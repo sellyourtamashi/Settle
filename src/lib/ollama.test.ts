@@ -60,8 +60,9 @@ describe('streamLocal', () => {
     const pieces: string[] = [];
     for await (const piece of streamLocal('m', [{ role: 'user', content: 'q' }])) pieces.push(piece);
     expect(pieces.join('')).toBe('Within 30 days');
-    const sent = JSON.parse(request.mock.calls[0][1].body);
-    expect(sent.think).toBe(false);
+    const init = request.mock.calls[0][1];
+    expect(JSON.parse(init.body).think).toBe(false);
+    expect(init.headers.Origin).toBe('');
   });
 
   it('explains when Ollama is closed', async () => {

@@ -5,6 +5,8 @@ export const OLLAMA_URL = 'http://127.0.0.1:11434';
 export const DEFAULT_MODEL = 'qwen3.5:9b';
 export const OLLAMA_DOWNLOAD = 'https://ollama.com/download';
 
+const NO_ORIGIN = { Origin: '' };
+
 export type LocalStatus = 'offline' | 'missing' | 'ready';
 
 export interface PullProgress {
@@ -20,7 +22,7 @@ function sameModel(installed: string, wanted: string): boolean {
 
 export async function localStatus(model: string): Promise<LocalStatus> {
   try {
-    const response = await request(`${OLLAMA_URL}/api/tags`, { method: 'GET' });
+    const response = await request(`${OLLAMA_URL}/api/tags`, { method: 'GET', headers: NO_ORIGIN });
     if (!response.ok) return 'offline';
     const data = (await response.json()) as { models?: { name: string }[] };
     return data.models?.some((item) => sameModel(item.name, model)) ? 'ready' : 'missing';
@@ -64,7 +66,7 @@ async function post(path: string, body: object, signal?: AbortSignal): Promise<R
   try {
     response = await request(`${OLLAMA_URL}${path}`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { ...NO_ORIGIN, 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
       signal,
     });
