@@ -1,0 +1,191 @@
+
+$(function () {
+    // 选择省份
+    $(".information>ul>li").hide();
+    $(".information>ul>li[province='Beijing']").show();
+
+    $(".province").click(function () {
+        var $prov = $(this).text();
+        $(this).addClass("at").siblings().removeClass("at");
+        $("#showprovince").text($prov);
+        $("#citySel")[0].style.display = "list-item";
+        $("#citNone").removeClass('curr');
+        $("#citySel").addClass('curr');
+        $(".selectRegion").css('display', 'none');
+        $(".selectArea").css('display', 'block');
+        $(".selectArea>ul").hide();
+        $(".selectArea>ul[current='" + $prov + "']").show();
+        $(".information>ul>li").hide();
+        $(".information>ul>li[province='" + $prov + "']").show();
+        $("input[name='port']").val("");
+
+        // var $prov=$(".at").text();
+        // $(".information>ul").hide();
+        // $(".listCont>li").show();
+        // $(".information>ul>li[province='"+$prov+"']").show();
+
+    });
+
+    // 重新选择省份，市区隐藏
+    $("#citNone").click(function () {
+
+        $("#citySel")[0].style.display = "none";
+        $(".selectArea").css('display', 'none');
+        $(".selectRegion").css('display', 'block');
+        $("#citNone").addClass('curr');
+        $("#citySel").removeClass('curr');
+        var $prov = $(".at").text();
+        $(".listCont>li").show();
+        $(".information>ul>li").hide();
+        $(".information>ul>li[province='" + $prov + "']").show();
+        $(".selectArea>ul>li").removeClass('ats');
+        $(".all").addClass('ats');
+    });
+
+    // 点击显示相关区域
+    $(".pitch").click(function () {
+        var $prov = $(this).text();
+        // alert($prov);
+        $(this).addClass("ats").siblings().removeClass("ats");
+        $(".listCont>li").hide();
+        jQuery(".listCont>li[city='" + $prov + "']").show();
+
+    });
+
+    // 点击全部显示
+    $(".all").click(function () {
+        $(this).addClass("ats").siblings().removeClass("ats");
+        var $prov = $(".at").text();
+        console.log($prov);
+        $(".information>ul>li").hide();
+        // $(".listCont>li").show();
+        $(".information>ul>li[province='" + $prov + "']").show();
+
+    });
+
+    // $(".province").first().click();
+
+    // $("input[name='port']").keyup(function(){
+    //     if($(this).val()){
+    //         searchport();
+    //     }else{
+    //         $("#list>li").show();
+    //         //$(".province").removeClass("on");
+    //         //$(".on").click();
+    //         $(".province").first().click();
+    //     }
+    // });
+    var goTop = $('#goToTop');
+    $(document).ready(function () {
+        goTop.hide();
+        $(function () {
+            var height = $(window).height();
+            $(window).scroll(function () {
+                if ($(window).scrollTop() > height) {
+                    goTop.fadeIn(500);
+                } else {
+                    goTop.fadeOut(500);
+                }
+            });
+            goTop.click(function (prem) {
+                prem.preventDefault();
+                var top = $(document).scrollTop();
+                var ini_h = 1;
+                timer = setInterval(function () {
+                    if (top - ini_h <= 0) {
+                        $(window).scrollTop(0);
+                        timer && clearInterval(timer);
+                    } else {
+                        top = top - ini_h;
+                        $(window).scrollTop(top);
+                    }
+                    ini_h += 5;
+                }, 15)
+            });
+        })
+    });
+
+
+
+});
+
+//
+function searchport() {
+    var $prov = $(".at").text();
+    var $port = $("input[name='port']").val().toLocaleLowerCase();
+    console.log($port);
+    if ($port == '') {
+        alert('Please input keywords');
+    } else {
+        $(".information>ul").css("display", "list-item");
+        $(".listCont>li").hide();
+        $(".listCont>li[province='" + $prov + "'][title*='" + $port + "']").show();
+        // var title = $(".listCont>li").attr("title").toLocaleLowerCase();
+        $(".listCont>li[title*='" + $port + "']").show();
+        $(".pitch").removeClass("on");
+        $("#showprovince").text('Select');
+        $("#tab>li").removeClass('curr');
+        $("#citySel").css('display', 'none');
+        $("#citNone").addClass('curr');
+        $(".selectRegion").css('display', 'block');
+        $(".selectArea").css('display', 'none');
+        $(".selectRegion>ul>li").removeClass('at');
+    }
+
+}
+
+$(document).ready(function () {
+    
+    // 右侧悬浮导航   当鼠标移入移出li元素时触发
+    $('.leftNavCont li').hover(
+        function () {
+            $(this).find('.leftNavImg').stop(true, true).fadeIn(300); // 淡入显示
+        },
+        function () {
+            $(this).find('.leftNavImg').stop(true, true).fadeOut(300); // 淡出隐藏
+        }
+    );
+    $('.padckleftUp').click(function () {
+        $('.leftNavContOther').slideToggle();
+        $('.leftNavContOne').slideToggle();
+    });
+    $('.leftNavContOne').click(function () {
+        $('.leftNavContOther').slideToggle();
+        $('.leftNavContOne').slideToggle();
+    });
+
+    // 置顶
+    $('.toTop').on('click', function () {
+        $('html, body').animate({ scrollTop: 0 }, 800);
+        return false;
+    });
+    // 选择语言
+    $('.mobSelectLan').click(function () {
+        $('.langContList').slideToggle();
+    });
+    if (window.innerWidth < 1024) {
+        window.addEventListener('scroll', function () {
+            // 页面滚动时执行的代码
+            $('.langContList').css('display', 'none');
+        });
+    }
+    // 微信二维码
+    var infourl = window.location.href;
+	$("#qrcode").qrcode({   
+	  render: "canvas", //canvas or table方式   
+	  width: 150, //宽度   
+	  height:150, //高度   
+	  text: infourl //域名解析后地址写成infourl   
+	});
+    $('.weixin').click(function () {
+        $('.weixinConte').slideToggle();
+    });
+    $('.weixinClose').click(function () {
+        $('.weixinConte').css('display','none')
+    });
+    window.addEventListener('scroll', function () {
+        // 页面滚动时执行的代码
+        $('.weixinConte').css('display','none')
+    });
+    
+});

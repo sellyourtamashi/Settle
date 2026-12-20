@@ -1,0 +1,10 @@
+function toggleToolBarTTSOpen() {
+	aria.start();
+}
+function toggleToolBar() {
+	aria.start();
+}
+function getToolbarMod() {
+	//aria.start();
+}
+

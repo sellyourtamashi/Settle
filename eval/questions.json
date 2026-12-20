@@ -1,0 +1,2454 @@
+[
+  {
+    "id": "rp-deadline-en",
+    "fact": "rp-deadline",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "I just arrived in China with an X1 visa. How many days do I have to apply for a residence permit?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days of arrival"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days upon"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "thirty days"
+        ]
+      }
+    ],
+    "expect": "30|thirty|trente|三十|٣٠|ثلاثين"
+  },
+  {
+    "id": "rp-deadline-fr",
+    "fact": "rp-deadline",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Je viens d'arriver en Chine avec un visa X1. Combien de jours ai-je pour demander un permis de séjour ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days of arrival"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days upon"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "thirty days"
+        ]
+      }
+    ],
+    "expect": "30|thirty|trente|三十|٣٠|ثلاثين"
+  },
+  {
+    "id": "rp-deadline-ar",
+    "fact": "rp-deadline",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "وصلت للتو إلى الصين بتأشيرة X1. كم يومًا لدي لتقديم طلب تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days of arrival"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days upon"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "thirty days"
+        ]
+      }
+    ],
+    "expect": "30|thirty|trente|三十|٣٠|ثلاثين"
+  },
+  {
+    "id": "rp-deadline-zh",
+    "fact": "rp-deadline",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "我刚持X1签证入境中国，需要在多少天内申请居留许可？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days of arrival"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days upon"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "30 days"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "thirty days"
+        ]
+      }
+    ],
+    "expect": "30|thirty|trente|三十|٣٠|ثلاثين"
+  },
+  {
+    "id": "rp-extend-en",
+    "fact": "rp-extend",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "How long before my residence permit expires should I apply to extend it?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days before the expiration"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days before your permit expires"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days prior to the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "30|week|month|semaine|mois|周|月|أسبوع|شهر|ثلاثين"
+  },
+  {
+    "id": "rp-extend-fr",
+    "fact": "rp-extend",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Combien de temps avant l'expiration de mon permis de séjour dois-je demander sa prolongation ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days before the expiration"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days before your permit expires"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days prior to the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "30|week|month|semaine|mois|周|月|أسبوع|شهر|ثلاثين"
+  },
+  {
+    "id": "rp-extend-ar",
+    "fact": "rp-extend",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "قبل كم من الوقت من انتهاء تصريح الإقامة يجب أن أطلب تمديده؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days before the expiration"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days before your permit expires"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days prior to the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "30|week|month|semaine|mois|周|月|أسبوع|شهر|ثلاثين"
+  },
+  {
+    "id": "rp-extend-zh",
+    "fact": "rp-extend",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "居留许可到期前多久需要申请延期？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "30 days before the expiration"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "30 days before your permit expires"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "30 days prior to the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "30|week|month|semaine|mois|周|月|أسبوع|شهر|ثلاثين"
+  },
+  {
+    "id": "nanning-extend-en",
+    "fact": "nanning-extend",
+    "topic": "nanning",
+    "lang": "en",
+    "question": "In Nanning, how early do students need to extend their residence permit?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "week|month|semaine|mois|周|月|أسبوع|شهر"
+  },
+  {
+    "id": "nanning-extend-fr",
+    "fact": "nanning-extend",
+    "topic": "nanning",
+    "lang": "fr",
+    "question": "À Nanning, combien de temps à l'avance les étudiants doivent-ils prolonger leur permis de séjour ?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "week|month|semaine|mois|周|月|أسبوع|شهر"
+  },
+  {
+    "id": "nanning-extend-ar",
+    "fact": "nanning-extend",
+    "topic": "nanning",
+    "lang": "ar",
+    "question": "في نانينغ، قبل كم من الوقت يجب على الطلاب تمديد تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "week|month|semaine|mois|周|月|أسبوع|شهر"
+  },
+  {
+    "id": "nanning-extend-zh",
+    "fact": "nanning-extend",
+    "topic": "nanning",
+    "lang": "zh",
+    "question": "在南宁，学生需要提前多久办理居留许可延期？",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "1 week before the expiration"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "one month from the expiration"
+        ]
+      }
+    ],
+    "expect": "week|month|semaine|mois|周|月|أسبوع|شهر"
+  },
+  {
+    "id": "fee-1y-en",
+    "fact": "fee-1y",
+    "topic": "fees",
+    "lang": "en",
+    "question": "How much does a residence permit valid for less than one year cost?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 400"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY400"
+        ]
+      }
+    ],
+    "expect": "400"
+  },
+  {
+    "id": "fee-1y-fr",
+    "fact": "fee-1y",
+    "topic": "fees",
+    "lang": "fr",
+    "question": "Combien coûte un permis de séjour valable moins d'un an ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 400"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY400"
+        ]
+      }
+    ],
+    "expect": "400"
+  },
+  {
+    "id": "fee-1y-ar",
+    "fact": "fee-1y",
+    "topic": "fees",
+    "lang": "ar",
+    "question": "كم تبلغ رسوم تصريح الإقامة الصالح لأقل من سنة؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 400"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY400"
+        ]
+      }
+    ],
+    "expect": "400"
+  },
+  {
+    "id": "fee-1y-zh",
+    "fact": "fee-1y",
+    "topic": "fees",
+    "lang": "zh",
+    "question": "有效期不到一年的居留许可要多少钱？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 400"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY400"
+        ]
+      }
+    ],
+    "expect": "400"
+  },
+  {
+    "id": "fee-3y-en",
+    "fact": "fee-3y",
+    "topic": "fees",
+    "lang": "en",
+    "question": "What is the fee for a residence permit valid for one to three years?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 800"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY800"
+        ]
+      }
+    ],
+    "expect": "800"
+  },
+  {
+    "id": "fee-3y-fr",
+    "fact": "fee-3y",
+    "topic": "fees",
+    "lang": "fr",
+    "question": "Quel est le tarif d'un permis de séjour valable de un à trois ans ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 800"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY800"
+        ]
+      }
+    ],
+    "expect": "800"
+  },
+  {
+    "id": "fee-3y-ar",
+    "fact": "fee-3y",
+    "topic": "fees",
+    "lang": "ar",
+    "question": "ما رسوم تصريح الإقامة الصالح من سنة إلى ثلاث سنوات؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 800"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY800"
+        ]
+      }
+    ],
+    "expect": "800"
+  },
+  {
+    "id": "fee-3y-zh",
+    "fact": "fee-3y",
+    "topic": "fees",
+    "lang": "zh",
+    "question": "有效期一到三年的居留许可收费多少？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "CNY 800"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "CNY800"
+        ]
+      }
+    ],
+    "expect": "800"
+  },
+  {
+    "id": "processing-en",
+    "fact": "processing",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "How long does it take for the exit-entry office to decide on a residence permit application?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "15 working days"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "10 working days"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "seven working days"
+        ]
+      }
+    ],
+    "expect": "15|10|7|seven|quinze|sept|dix|十五|十|七|خمسة عشر|عشرة|سبعة"
+  },
+  {
+    "id": "processing-fr",
+    "fact": "processing",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Combien de temps faut-il au bureau des entrées et sorties pour statuer sur une demande de permis de séjour ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "15 working days"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "10 working days"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "seven working days"
+        ]
+      }
+    ],
+    "expect": "15|10|7|seven|quinze|sept|dix|十五|十|七|خمسة عشر|عشرة|سبعة"
+  },
+  {
+    "id": "processing-ar",
+    "fact": "processing",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "كم من الوقت يستغرق مكتب الدخول والخروج للبت في طلب تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "15 working days"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "10 working days"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "seven working days"
+        ]
+      }
+    ],
+    "expect": "15|10|7|seven|quinze|sept|dix|十五|十|七|خمسة عشر|عشرة|سبعة"
+  },
+  {
+    "id": "processing-zh",
+    "fact": "processing",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "出入境管理部门审批居留许可申请需要多长时间？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "15 working days"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "10 working days"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "seven working days"
+        ]
+      }
+    ],
+    "expect": "15|10|7|seven|quinze|sept|dix|十五|十|七|خمسة عشر|عشرة|سبعة"
+  },
+  {
+    "id": "nanning-address-en",
+    "fact": "nanning-address",
+    "topic": "nanning",
+    "lang": "en",
+    "question": "What is the address of the Exit-Entry Administration in Nanning?",
+    "relevant": [
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Yu Dong Avenue"
+        ]
+      }
+    ],
+    "expect": "Yu ?Dong|玉洞"
+  },
+  {
+    "id": "nanning-address-fr",
+    "fact": "nanning-address",
+    "topic": "nanning",
+    "lang": "fr",
+    "question": "Quelle est l'adresse du bureau des entrées et sorties à Nanning ?",
+    "relevant": [
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Yu Dong Avenue"
+        ]
+      }
+    ],
+    "expect": "Yu ?Dong|玉洞"
+  },
+  {
+    "id": "nanning-address-ar",
+    "fact": "nanning-address",
+    "topic": "nanning",
+    "lang": "ar",
+    "question": "ما هو عنوان إدارة الدخول والخروج في نانينغ؟",
+    "relevant": [
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Yu Dong Avenue"
+        ]
+      }
+    ],
+    "expect": "Yu ?Dong|玉洞"
+  },
+  {
+    "id": "nanning-address-zh",
+    "fact": "nanning-address",
+    "topic": "nanning",
+    "lang": "zh",
+    "question": "南宁出入境管理部门的地址在哪里？",
+    "relevant": [
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Yu Dong Avenue"
+        ]
+      }
+    ],
+    "expect": "Yu ?Dong|玉洞"
+  },
+  {
+    "id": "work-en",
+    "fact": "work",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "Can I work part-time or do an internship while holding a student residence permit?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "part-time"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "internship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-fr",
+    "fact": "work",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Puis-je travailler à temps partiel ou faire un stage avec un permis de séjour étudiant ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "part-time"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "internship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-ar",
+    "fact": "work",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "هل يمكنني العمل بدوام جزئي أو القيام بتدريب وأنا أحمل تصريح إقامة طالب؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "part-time"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "internship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-zh",
+    "fact": "work",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "持学习类居留许可可以兼职或实习吗？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "part-time"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "internship"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "internship"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temp-registration-en",
+    "fact": "temp-registration",
+    "topic": "nanning",
+    "lang": "en",
+    "question": "Where and how quickly must I register my temporary residence after arriving in Nanning?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "24 hours"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "Bin Hu"
+        ]
+      }
+    ],
+    "expect": "24"
+  },
+  {
+    "id": "temp-registration-fr",
+    "fact": "temp-registration",
+    "topic": "nanning",
+    "lang": "fr",
+    "question": "Où et dans quel délai dois-je faire l'enregistrement de résidence temporaire après mon arrivée à Nanning ?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "24 hours"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "Bin Hu"
+        ]
+      }
+    ],
+    "expect": "24"
+  },
+  {
+    "id": "temp-registration-ar",
+    "fact": "temp-registration",
+    "topic": "nanning",
+    "lang": "ar",
+    "question": "أين وخلال كم من الوقت يجب أن أسجل إقامتي المؤقتة بعد وصولي إلى نانينغ؟",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "24 hours"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "Bin Hu"
+        ]
+      }
+    ],
+    "expect": "24"
+  },
+  {
+    "id": "temp-registration-zh",
+    "fact": "temp-registration",
+    "topic": "nanning",
+    "lang": "zh",
+    "question": "到南宁后，我要在多长时间内、去哪里办理临时住宿登记？",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "24 hours"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "Bin Hu"
+        ]
+      }
+    ],
+    "expect": "24"
+  },
+  {
+    "id": "medical-nanning-en",
+    "fact": "medical-nanning",
+    "topic": "nanning",
+    "lang": "en",
+    "question": "Where do I do the medical examination in Nanning and how much does it cost?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "295"
+        ]
+      }
+    ],
+    "expect": "295"
+  },
+  {
+    "id": "medical-nanning-fr",
+    "fact": "medical-nanning",
+    "topic": "nanning",
+    "lang": "fr",
+    "question": "Où faire l'examen médical à Nanning et combien coûte-t-il ?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "295"
+        ]
+      }
+    ],
+    "expect": "295"
+  },
+  {
+    "id": "medical-nanning-ar",
+    "fact": "medical-nanning",
+    "topic": "nanning",
+    "lang": "ar",
+    "question": "أين أجري الفحص الطبي في نانينغ وكم تكلفته؟",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "295"
+        ]
+      }
+    ],
+    "expect": "295"
+  },
+  {
+    "id": "medical-nanning-zh",
+    "fact": "medical-nanning",
+    "topic": "nanning",
+    "lang": "zh",
+    "question": "在南宁去哪里体检？费用是多少？",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "295"
+        ]
+      }
+    ],
+    "expect": "295"
+  },
+  {
+    "id": "change-info-en",
+    "fact": "change-info",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "I got a new passport. How many days do I have to update my residence permit?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "10 days after the change"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "within 10 days"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "within 10 days"
+        ]
+      }
+    ],
+    "expect": "10|ten|dix|十|عشرة"
+  },
+  {
+    "id": "change-info-fr",
+    "fact": "change-info",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "J'ai un nouveau passeport. Combien de jours ai-je pour mettre à jour mon permis de séjour ?",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "10 days after the change"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "within 10 days"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "within 10 days"
+        ]
+      }
+    ],
+    "expect": "10|ten|dix|十|عشرة"
+  },
+  {
+    "id": "change-info-ar",
+    "fact": "change-info",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "حصلت على جواز سفر جديد. كم يومًا لدي لتحديث تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "10 days after the change"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "within 10 days"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "within 10 days"
+        ]
+      }
+    ],
+    "expect": "10|ten|dix|十|عشرة"
+  },
+  {
+    "id": "change-info-zh",
+    "fact": "change-info",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "我换了新护照，需要在几天内更新居留许可信息？",
+    "relevant": [
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "10 days after the change"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "within 10 days"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "within 10 days"
+        ]
+      }
+    ],
+    "expect": "10|ten|dix|十|عشرة"
+  },
+  {
+    "id": "lost-passport-en",
+    "fact": "lost-passport",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "What should I do if I lose my passport and residence permit?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "lost, damaged, or stolen"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "lost their passports"
+        ]
+      },
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "lost, stolen or robbed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lost-passport-fr",
+    "fact": "lost-passport",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Que dois-je faire si je perds mon passeport et mon permis de séjour ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "lost, damaged, or stolen"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "lost their passports"
+        ]
+      },
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "lost, stolen or robbed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lost-passport-ar",
+    "fact": "lost-passport",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "ماذا أفعل إذا فقدت جواز سفري وتصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "lost, damaged, or stolen"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "lost their passports"
+        ]
+      },
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "lost, stolen or robbed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lost-passport-zh",
+    "fact": "lost-passport",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "护照和居留许可丢了怎么办？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "lost, damaged, or stolen"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "lost their passports"
+        ]
+      },
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "lost, stolen or robbed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "receipt-stay-en",
+    "fact": "receipt-stay",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "Can I stay in China legally while my passport is held for the residence permit application?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "legally stay"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "stay in China legally"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "lawfully stay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "receipt-stay-fr",
+    "fact": "receipt-stay",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Puis-je rester légalement en Chine pendant que mon passeport est retenu pour la demande de permis de séjour ?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "legally stay"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "stay in China legally"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "lawfully stay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "receipt-stay-ar",
+    "fact": "receipt-stay",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "هل يمكنني البقاء في الصين بشكل قانوني بينما يُحتجز جواز سفري لمعالجة طلب تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "legally stay"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "stay in China legally"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "lawfully stay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "receipt-stay-zh",
+    "fact": "receipt-stay",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "护照因办理居留许可被收走期间，我可以合法留在中国吗？",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "legally stay"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "stay in China legally"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "lawfully stay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visa-free-en",
+    "fact": "visa-free",
+    "topic": "visa",
+    "lang": "en",
+    "question": "I entered China visa-free. Can I apply for a study residence permit directly?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "visa exemption"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visa-free-fr",
+    "fact": "visa-free",
+    "topic": "visa",
+    "lang": "fr",
+    "question": "Je suis entré en Chine sans visa. Puis-je demander directement un permis de séjour pour études ?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "visa exemption"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visa-free-ar",
+    "fact": "visa-free",
+    "topic": "visa",
+    "lang": "ar",
+    "question": "دخلت الصين بدون تأشيرة. هل يمكنني التقدم مباشرة بطلب تصريح إقامة للدراسة؟",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "visa exemption"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visa-free-zh",
+    "fact": "visa-free",
+    "topic": "visa",
+    "lang": "zh",
+    "question": "我是免签入境中国的，可以直接申请学习类居留许可吗？",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "visa exemption"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x1-x2-en",
+    "fact": "x1-x2",
+    "topic": "visa",
+    "lang": "en",
+    "question": "What is the difference between an X1 and an X2 visa?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "more than 180 days"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x1-x2-fr",
+    "fact": "x1-x2",
+    "topic": "visa",
+    "lang": "fr",
+    "question": "Quelle est la différence entre un visa X1 et un visa X2 ?",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "more than 180 days"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x1-x2-ar",
+    "fact": "x1-x2",
+    "topic": "visa",
+    "lang": "ar",
+    "question": "ما الفرق بين تأشيرة X1 وتأشيرة X2؟",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "more than 180 days"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x1-x2-zh",
+    "fact": "x1-x2",
+    "topic": "visa",
+    "lang": "zh",
+    "question": "X1签证和X2签证有什么区别？",
+    "relevant": [
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "more than 180 days"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "health-cert-en",
+    "fact": "health-cert",
+    "topic": "residence permit",
+    "lang": "en",
+    "question": "Do I need a health certificate to apply for a residence permit?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "Physical Examination"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "Medical Examination"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "medical examination"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Physical Examination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-cert-fr",
+    "fact": "health-cert",
+    "topic": "residence permit",
+    "lang": "fr",
+    "question": "Ai-je besoin d'un certificat médical pour demander un permis de séjour ?",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "Physical Examination"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "Medical Examination"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "medical examination"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Physical Examination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-cert-ar",
+    "fact": "health-cert",
+    "topic": "residence permit",
+    "lang": "ar",
+    "question": "هل أحتاج إلى شهادة صحية لطلب تصريح الإقامة؟",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "Physical Examination"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "Medical Examination"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "medical examination"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Physical Examination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-cert-zh",
+    "fact": "health-cert",
+    "topic": "residence permit",
+    "lang": "zh",
+    "question": "申请居留许可需要健康证明吗？",
+    "relevant": [
+      {
+        "source": "nia-residence-permit",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "health certificate"
+        ]
+      },
+      {
+        "source": "beijing-student-residence",
+        "contains": [
+          "Physical Examination"
+        ]
+      },
+      {
+        "source": "beijing-residence-x1",
+        "contains": [
+          "Medical Examination"
+        ]
+      },
+      {
+        "source": "gxmu-residence-permit",
+        "contains": [
+          "medical examination"
+        ]
+      },
+      {
+        "source": "gxu-residence-permit",
+        "contains": [
+          "Physical Examination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "x2-extend-en",
+    "fact": "x2-extend",
+    "topic": "visa",
+    "lang": "en",
+    "question": "Can I extend my stay on an X2 visa, and for how long?",
+    "relevant": [
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "X2 visa shall submit"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "X2 visa holders"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x2-extend-fr",
+    "fact": "x2-extend",
+    "topic": "visa",
+    "lang": "fr",
+    "question": "Puis-je prolonger mon séjour avec un visa X2, et pour combien de temps ?",
+    "relevant": [
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "X2 visa shall submit"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "X2 visa holders"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x2-extend-ar",
+    "fact": "x2-extend",
+    "topic": "visa",
+    "lang": "ar",
+    "question": "هل يمكنني تمديد إقامتي بتأشيرة X2، ولأي مدة؟",
+    "relevant": [
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "X2 visa shall submit"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "X2 visa holders"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "x2-extend-zh",
+    "fact": "x2-extend",
+    "topic": "visa",
+    "lang": "zh",
+    "question": "X2签证可以延长停留期吗？最多能延长多久？",
+    "relevant": [
+      {
+        "source": "nia-visa-extension",
+        "contains": [
+          "X2 visa shall submit"
+        ]
+      },
+      {
+        "source": "shanghai-study-residence",
+        "contains": [
+          "X2 visa holders"
+        ]
+      }
+    ],
+    "expect": "180"
+  },
+  {
+    "id": "bank-account-en",
+    "fact": "bank-account",
+    "topic": "banking",
+    "lang": "en",
+    "question": "What documents do I need to open a bank account in China?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "open a bank account with your passport"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Passport"
+        ]
+      }
+    ],
+    "expect": "passport|passeport|护照|جواز"
+  },
+  {
+    "id": "bank-account-fr",
+    "fact": "bank-account",
+    "topic": "banking",
+    "lang": "fr",
+    "question": "Quels documents me faut-il pour ouvrir un compte bancaire en Chine ?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "open a bank account with your passport"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Passport"
+        ]
+      }
+    ],
+    "expect": "passport|passeport|护照|جواز"
+  },
+  {
+    "id": "bank-account-ar",
+    "fact": "bank-account",
+    "topic": "banking",
+    "lang": "ar",
+    "question": "ما المستندات التي أحتاجها لفتح حساب بنكي في الصين؟",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "open a bank account with your passport"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Passport"
+        ]
+      }
+    ],
+    "expect": "passport|passeport|护照|جواز"
+  },
+  {
+    "id": "bank-account-zh",
+    "fact": "bank-account",
+    "topic": "banking",
+    "lang": "zh",
+    "question": "在中国开银行账户需要什么证件？",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "open a bank account with your passport"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Passport"
+        ]
+      }
+    ],
+    "expect": "passport|passeport|护照|جواز"
+  },
+  {
+    "id": "alipay-card-en",
+    "fact": "alipay-card",
+    "topic": "banking",
+    "lang": "en",
+    "question": "Can I link my foreign Visa or Mastercard to Alipay?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "added to Alipay"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Alipay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alipay-card-fr",
+    "fact": "alipay-card",
+    "topic": "banking",
+    "lang": "fr",
+    "question": "Puis-je lier ma carte Visa ou Mastercard étrangère à Alipay ?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "added to Alipay"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Alipay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alipay-card-ar",
+    "fact": "alipay-card",
+    "topic": "banking",
+    "lang": "ar",
+    "question": "هل يمكنني ربط بطاقة فيزا أو ماستركارد الأجنبية بتطبيق Alipay؟",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "added to Alipay"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Alipay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alipay-card-zh",
+    "fact": "alipay-card",
+    "topic": "banking",
+    "lang": "zh",
+    "question": "我可以把外国的Visa或万事达卡绑定到支付宝吗？",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "added to Alipay"
+        ]
+      },
+      {
+        "source": "beijing-bank-card",
+        "contains": [
+          "Alipay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cash-en",
+    "fact": "cash",
+    "topic": "banking",
+    "lang": "en",
+    "question": "Where can I get Chinese cash or exchange money when I arrive?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "ATMs"
+        ]
+      },
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "currency exchange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cash-fr",
+    "fact": "cash",
+    "topic": "banking",
+    "lang": "fr",
+    "question": "Où puis-je obtenir des espèces en yuans ou changer de l'argent à mon arrivée ?",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "ATMs"
+        ]
+      },
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "currency exchange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cash-ar",
+    "fact": "cash",
+    "topic": "banking",
+    "lang": "ar",
+    "question": "أين يمكنني الحصول على نقود صينية أو تبديل العملة عند وصولي؟",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "ATMs"
+        ]
+      },
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "currency exchange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cash-zh",
+    "fact": "cash",
+    "topic": "banking",
+    "lang": "zh",
+    "question": "刚到中国，在哪里可以取人民币现金或换钱？",
+    "relevant": [
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "ATMs"
+        ]
+      },
+      {
+        "source": "pboc-payment-guide",
+        "contains": [
+          "currency exchange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "csc-stipend-en",
+    "fact": "csc-stipend",
+    "topic": "scholarship",
+    "lang": "en",
+    "question": "How much is the monthly CSC scholarship stipend for master's students?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "3,000 per month"
+        ]
+      },
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "3,000 per month"
+        ]
+      }
+    ],
+    "expect": "3[,.  ]?000"
+  },
+  {
+    "id": "csc-stipend-fr",
+    "fact": "csc-stipend",
+    "topic": "scholarship",
+    "lang": "fr",
+    "question": "Quel est le montant mensuel de l'allocation de la bourse CSC pour les étudiants en master ?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "3,000 per month"
+        ]
+      },
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "3,000 per month"
+        ]
+      }
+    ],
+    "expect": "3[,.  ]?000"
+  },
+  {
+    "id": "csc-stipend-ar",
+    "fact": "csc-stipend",
+    "topic": "scholarship",
+    "lang": "ar",
+    "question": "كم تبلغ المنحة الشهرية لطلاب الماجستير في منحة CSC؟",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "3,000 per month"
+        ]
+      },
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "3,000 per month"
+        ]
+      }
+    ],
+    "expect": "3[,.  ]?000"
+  },
+  {
+    "id": "csc-stipend-zh",
+    "fact": "csc-stipend",
+    "topic": "scholarship",
+    "lang": "zh",
+    "question": "CSC奖学金硕士生每月生活费是多少？",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "3,000 per month"
+        ]
+      },
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "3,000 per month"
+        ]
+      }
+    ],
+    "expect": "3[,.  ]?000"
+  },
+  {
+    "id": "csc-housing-en",
+    "fact": "csc-housing",
+    "topic": "scholarship",
+    "lang": "en",
+    "question": "If I live off campus on a CSC scholarship as a master's student, how much accommodation subsidy do I get?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "700 per month"
+        ]
+      }
+    ],
+    "expect": "700"
+  },
+  {
+    "id": "csc-housing-fr",
+    "fact": "csc-housing",
+    "topic": "scholarship",
+    "lang": "fr",
+    "question": "Si je vis hors du campus avec une bourse CSC en master, quel est le montant de l'aide au logement ?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "700 per month"
+        ]
+      }
+    ],
+    "expect": "700"
+  },
+  {
+    "id": "csc-housing-ar",
+    "fact": "csc-housing",
+    "topic": "scholarship",
+    "lang": "ar",
+    "question": "إذا كنت أعيش خارج الحرم الجامعي بمنحة CSC كطالب ماجستير، فكم يبلغ بدل السكن؟",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "700 per month"
+        ]
+      }
+    ],
+    "expect": "700"
+  },
+  {
+    "id": "csc-housing-zh",
+    "fact": "csc-housing",
+    "topic": "scholarship",
+    "lang": "zh",
+    "question": "CSC奖学金硕士生如果住在校外，住宿补贴是多少？",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "700 per month"
+        ]
+      }
+    ],
+    "expect": "700"
+  },
+  {
+    "id": "csc-absence-en",
+    "fact": "csc-absence",
+    "topic": "scholarship",
+    "lang": "en",
+    "question": "What happens to my CSC stipend if I leave China for more than 15 days?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "more than 15 days"
+        ]
+      }
+    ],
+    "expect": "stop|arrêt|suspend|interromp|停|توقف|إيقاف|وقف"
+  },
+  {
+    "id": "csc-absence-fr",
+    "fact": "csc-absence",
+    "topic": "scholarship",
+    "lang": "fr",
+    "question": "Qu'arrive-t-il à mon allocation CSC si je quitte la Chine plus de 15 jours ?",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "more than 15 days"
+        ]
+      }
+    ],
+    "expect": "stop|arrêt|suspend|interromp|停|توقف|إيقاف|وقف"
+  },
+  {
+    "id": "csc-absence-ar",
+    "fact": "csc-absence",
+    "topic": "scholarship",
+    "lang": "ar",
+    "question": "ماذا يحدث لمنحتي الشهرية من CSC إذا غادرت الصين لأكثر من 15 يومًا؟",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "more than 15 days"
+        ]
+      }
+    ],
+    "expect": "stop|arrêt|suspend|interromp|停|توقف|إيقاف|وقف"
+  },
+  {
+    "id": "csc-absence-zh",
+    "fact": "csc-absence",
+    "topic": "scholarship",
+    "lang": "zh",
+    "question": "如果我离开中国超过15天，CSC生活费会怎样？",
+    "relevant": [
+      {
+        "source": "csc-coverage",
+        "contains": [
+          "more than 15 days"
+        ]
+      }
+    ],
+    "expect": "stop|arrêt|suspend|interromp|停|توقف|إيقاف|وقف"
+  },
+  {
+    "id": "csc-age-en",
+    "fact": "csc-age",
+    "topic": "scholarship",
+    "lang": "en",
+    "question": "What is the age limit to apply for a CSC master's scholarship?",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "under the age of 35"
+        ]
+      }
+    ],
+    "expect": "35"
+  },
+  {
+    "id": "csc-age-fr",
+    "fact": "csc-age",
+    "topic": "scholarship",
+    "lang": "fr",
+    "question": "Quel est l'âge limite pour demander une bourse CSC de master ?",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "under the age of 35"
+        ]
+      }
+    ],
+    "expect": "35"
+  },
+  {
+    "id": "csc-age-ar",
+    "fact": "csc-age",
+    "topic": "scholarship",
+    "lang": "ar",
+    "question": "ما الحد الأقصى للعمر للتقدم لمنحة CSC للماجستير؟",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "under the age of 35"
+        ]
+      }
+    ],
+    "expect": "35"
+  },
+  {
+    "id": "csc-age-zh",
+    "fact": "csc-age",
+    "topic": "scholarship",
+    "lang": "zh",
+    "question": "申请CSC硕士奖学金的年龄上限是多少？",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "under the age of 35"
+        ]
+      }
+    ],
+    "expect": "35"
+  },
+  {
+    "id": "csc-letters-en",
+    "fact": "csc-letters",
+    "topic": "scholarship",
+    "lang": "en",
+    "question": "How many recommendation letters do I need for a CSC master's application?",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "two recommendation letters"
+        ]
+      }
+    ],
+    "expect": "2|two|deux|两|二|اثن|خطابين|رسالتين"
+  },
+  {
+    "id": "csc-letters-fr",
+    "fact": "csc-letters",
+    "topic": "scholarship",
+    "lang": "fr",
+    "question": "Combien de lettres de recommandation faut-il pour une candidature CSC en master ?",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "two recommendation letters"
+        ]
+      }
+    ],
+    "expect": "2|two|deux|两|二|اثن|خطابين|رسالتين"
+  },
+  {
+    "id": "csc-letters-ar",
+    "fact": "csc-letters",
+    "topic": "scholarship",
+    "lang": "ar",
+    "question": "كم عدد خطابات التوصية التي أحتاجها لطلب منحة CSC للماجستير؟",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "two recommendation letters"
+        ]
+      }
+    ],
+    "expect": "2|two|deux|两|二|اثن|خطابين|رسالتين"
+  },
+  {
+    "id": "csc-letters-zh",
+    "fact": "csc-letters",
+    "topic": "scholarship",
+    "lang": "zh",
+    "question": "申请CSC硕士奖学金需要几封推荐信？",
+    "relevant": [
+      {
+        "source": "csc-application-guide",
+        "contains": [
+          "two recommendation letters"
+        ]
+      }
+    ],
+    "expect": "2|two|deux|两|二|اثن|خطابين|رسالتين"
+  },
+  {
+    "id": "none-1-en",
+    "fact": "none-1",
+    "topic": "out of scope",
+    "lang": "en",
+    "question": "How do I get a Chinese driver's license?",
+    "relevant": []
+  },
+  {
+    "id": "none-2-en",
+    "fact": "none-2",
+    "topic": "out of scope",
+    "lang": "en",
+    "question": "What time does the Nanning metro close?",
+    "relevant": []
+  },
+  {
+    "id": "none-1-fr",
+    "fact": "none-1",
+    "topic": "out of scope",
+    "lang": "fr",
+    "question": "Comment obtenir un permis de conduire chinois ?",
+    "relevant": []
+  },
+  {
+    "id": "none-2-fr",
+    "fact": "none-2",
+    "topic": "out of scope",
+    "lang": "fr",
+    "question": "Puis-je amener mon chat en Chine ?",
+    "relevant": []
+  },
+  {
+    "id": "none-1-ar",
+    "fact": "none-1",
+    "topic": "out of scope",
+    "lang": "ar",
+    "question": "كيف أحصل على رخصة قيادة صينية؟",
+    "relevant": []
+  },
+  {
+    "id": "none-2-ar",
+    "fact": "none-2",
+    "topic": "out of scope",
+    "lang": "ar",
+    "question": "ما أفضل مطعم حلال في نانينغ؟",
+    "relevant": []
+  },
+  {
+    "id": "none-1-zh",
+    "fact": "none-1",
+    "topic": "out of scope",
+    "lang": "zh",
+    "question": "怎么考中国驾照？",
+    "relevant": []
+  },
+  {
+    "id": "none-2-zh",
+    "fact": "none-2",
+    "topic": "out of scope",
+    "lang": "zh",
+    "question": "南宁地铁几点停运？",
+    "relevant": []
+  }
+]

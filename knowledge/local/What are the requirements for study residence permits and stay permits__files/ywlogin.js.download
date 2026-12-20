@@ -1,0 +1,170 @@
+﻿//检索接口热搜词获取
+  function text() {
+            const param = {
+                "uid": "123",
+                "size": 10
+            }
+            const xhr = new XMLHttpRequest();
+            xhr.open('POST', 'https://intlsearch.shanghai.gov.cn/en/airec/api/query-discovery', true);//
+            xhr.setRequestHeader('Content-Type', 'text/plain');
+
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState === 4) {
+                    if (xhr.status >= 200 && xhr.status < 300) {
+                        const responseData = JSON.parse(xhr.responseText);
+                        const hotWords = responseData.result.item_list
+                        const hotWordsContainer = document.querySelector('.search-box .text-hot');
+                        if (hotWordsContainer) {
+                            const titleElement = hotWordsContainer.querySelector('h4');
+                            hotWordsContainer.innerHTML = '';
+                            if (titleElement) {
+                                hotWordsContainer.appendChild(titleElement);
+                            }
+
+                            hotWords.forEach(word => {
+                                const wordLink = document.createElement('a');
+                                wordLink.title = word;
+                                wordLink.target = '_blank';
+                                wordLink.href = `/en-Search/index.html#search/query=${encodeURIComponent(word)}`;
+                                wordLink.textContent = word;
+                                hotWordsContainer.appendChild(wordLink);
+                            });
+                        }
+
+                    }
+                }
+            };
+
+            xhr.send(JSON.stringify(param));
+        }
+        setTimeout(() => {
+            text()
+        }, 1000)
+//无障碍、统计JS
+ document.writeln("<script type=\"text/javascript\" src=\"https://jhelper.shanghai.gov.cn/publicJS/81000009.js\"></script>");
+//回车调用检索按钮
+$('#query').keydown(function(event){
+                if(event.keyCode == 13){
+                    doSubmitForm();
+                }
+            });
+//跨域跳转提示框
+$(function() {
+  const whiteListDomains = ['.shanghai.gov.cn', '.sh.gov.cn'];
+  const $dialog = $('<div class="link-tips" id="dialog" style="display: none;">' +
+    '<div class="tip-wrap">' +
+    '<div class="tip-inner">' +
+    '<div class="white-panel">' +
+    '<p>You are leaving this site and<br>' +
+    'will be connected to a third-party website.</p>' +
+    '<div class="btn-cont">' +
+    '<a href="javascript:void(0)" title="Back" id="dialog_cancel">Back</a>' +
+    '<a href="javascript:void(0)" title="Continue" id="dialog_confirm">Continue</a></div></div></div></div></div>');
+
+  $('body').append($dialog);
+
+  $('body').on('click', 'a', function(event) {
+    const currentLink = $(this).attr('href');
+    
+    if (/^https?:\/\//i.test(currentLink)) {
+      const isInWhiteList = whiteListDomains.some(function(domain) {
+        return currentLink.indexOf(domain) !== -1;
+      });
+
+      if (!isInWhiteList) {
+        event.preventDefault();
+        $dialog.show();
+
+        $('#dialog_confirm').off('click').click(function(event) {
+          event.stopPropagation();
+          window.open(currentLink, '_blank');
+          $dialog.hide();
+        });
+      }
+    }
+  });
+
+  $('#dialog_cancel').click(function(event) {
+    event.preventDefault();
+    $dialog.hide();
+  });
+});
+//微信分享
+$(function () {
+        if (navigator.userAgent.toLowerCase().indexOf("micromessenger") !== -1) {
+          const script = document.createElement("script");
+          script.src = "https://english.shanghai.gov.cn/assets/js/share.min.js";
+          script.onload = function () {
+            shareWechat({
+              title: document.title || "SHANGHAI CHINA",
+              desc: "For more information, visit english.shanghai.gov.cn",
+              link: window.location.href,
+              imgUrl: document.querySelector("meta[name=share-icon]")?.getAttribute("content")||"https://english.shanghai.gov.cn/assets/img/englishwxfx.jpg",
+            });
+          };
+          document.body.appendChild(script);
+        }
+      });
+//邮箱js
+document.writeln("<script src=\'https://english.shanghai.gov.cn/assets/js/email-alerts.min.js\'></script>");
+document.getElementById('email-alerts').addEventListener('click', function () {
+        $email.open('1','英文站点')
+      })
+document.getElementById('email-alerts-phone').addEventListener('click', function () {
+        $email.open('1','英文站点')
+      })
+//底部微信二维码
+$('.footer-apps ul li a').click(function(){
+        var classid=$(this).attr('id');
+        $('.'+classid).toggle()
+    });
+    $('.footer-apps ul li a').mouseenter(function(){
+        var classid=$(this).attr('id');
+        $('.'+classid).addClass('active')
+    }).mouseleave(function(){
+        var classid=$(this).attr('id');
+        $('.'+classid).removeClass('active')
+    })
+
+// 禁止图片上的右键
+//$("img").bind('contextmenu', function () {
+//    return false;
+//})
+
+// 禁用视频下载按钮
+var videoElement = document.querySelector('video');
+videoElement.setAttribute('controlslist', 'nodownload');
+// html5-video标签屏蔽右键视频另存为的js代码
+$(".contentVideo").bind('contextmenu', function () {
+    return false;
+})
+
+//旧版跨域跳转
+//$(function(){
+//	$('a').not('#aToUrl').click(function(){
+//		var href = $(this).attr('href');
+//		if(href!=undefined && href!=null){
+//			if(href.indexOf('en.shanghai.gov.cn') == -1 && href.indexOf('http') == 0
+//			){
+//				$('#aToUrl').attr('href', href);
+//				$(location).attr('href','/assets/Outside.html?href='+href);
+//				return false
+//			}
+//		}
+//	})
+//})
+
+
+//微信二维码
+//$('.share1 ul li a').mouseenter(function(){
+ //       var classid=$(this).attr('id');
+//        $('.'+classid).addClass('active')
+ //       }).mouseleave(function(){
+ //       var classid=$(this).attr('id');
+//        $('.'+classid).removeClass('active')
+//});
+//手机端微信二维码
+//$('.share2 li a').click(function(){
+ //       var classid=$(this).attr('id');
+  //      $('.'+classid).toggle()
+ //   });

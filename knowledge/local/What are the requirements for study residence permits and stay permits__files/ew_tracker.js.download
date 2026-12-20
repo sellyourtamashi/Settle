@@ -1,0 +1,53 @@
+var _paq = window._paq || [];
+(function () {
+    window._tracker_ = function (a, b) {
+        if (!/\d+/.test(b) && !a) {
+            return
+        }
+        if (a) {
+            _paq.push(["setUserId", a]);
+            _paq.push([function () {
+                window._tracker_user_ = this.getUserId()
+            }])
+        }
+        _paq.push(["trackPageView"]);
+        _paq.push(["enableLinkTracking"]);
+        (function () {
+            var u = "//stat.shanghai.gov.cn/stat/";
+            _paq.push(["setTrackerUrl", u + "traffic.php"]);
+            _paq.push(["setSiteId", b]);
+            var d = document, g = d.createElement("script"), s = d.getElementsByTagName("script")[0];
+            g.type = "text/javascript";
+            g.async = true;
+            g.src = u + "traffic_v2.js";
+            s.parentNode.insertBefore(g, s)
+        })()
+
+        _paq.push([function () {
+            function checkMethodExists(obj, methodName, timeout, maxRetries) {
+                if (obj[methodName]) {
+                    window._tracker_visitor_ = obj[methodName]();
+                } else {
+                    if (maxRetries <= 0) {
+                        return;
+                    }
+                    setTimeout(function () {
+                        checkMethodExists(obj, methodName, timeout, maxRetries - 1);
+                    }, timeout)
+                }
+            }
+            checkMethodExists(this, 'getVisitorId', 200, 10);
+        }]);
+    };
+    window._tracker_event_ = function (a, b) {
+        _paq.push(["trackEvent", a, b])
+    };
+    window._tracker_set_user_ = function (a) {
+        if (a) {
+            _paq.push(["setUserId", a]);
+            _paq.push([function () {
+                window._tracker_user_ = this.getUserId()
+            }])
+        }
+    }
+})();

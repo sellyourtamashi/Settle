@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "rp-deadline-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "I just arrived in China with an X1 visa. How many days do I have to apply for a residence permit?",
+    "answer": "You must apply for your residence permit within 30 days of arrival [1][3][4]. Please confirm the specific deadline and location with your university's international office.",
+    "cited": [
+      1,
+      3,
+      4
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 984,
+    "totalMs": 1530
+  },
+  {
+    "id": "rp-deadline-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Je viens d'arriver en Chine avec un visa X1. Combien de jours ai-je pour demander un permis de séjour ?",
+    "answer": "Vous avez 30 jours après votre arrivée en Chine pour demander un permis de séjour [4][5].\n\nVeuillez confirmer cette date limite exacte avec le bureau international de votre université, car les règles peuvent varier selon la ville.",
+    "cited": [
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 689,
+    "totalMs": 1471
+  },
+  {
+    "id": "rp-deadline-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "وصلت للتو إلى الصين بتأشيرة X1. كم يومًا لدي لتقديم طلب تصريح الإقامة؟",
+    "answer": "في الصين، يجب على الطلاب الدوليين الذين يحملون تأشيرة دراسة (X1 أو X2) تقديم طلب الحصول على تصريح الإقامة في غضون 30 يومًا من وصولهم [6]. يرجى التأكد من مواعيد النهائي المحددة مع مكتبك الدولي في الجامعة.",
+    "cited": [
+      6
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 693,
+    "totalMs": 1600
+  },
+  {
+    "id": "rp-deadline-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "我刚持X1签证入境中国，需要在多少天内申请居留许可？",
+    "answer": "根据官方文件，如果您持有 X1 签证入境中国且该签证注明需要入境后申请居留许可，您必须在抵达后的**30 天内**向当地出入境管理部门提交申请 [5][6]。\n\n请注意：上海的规定明确指出需在 30 天内办理 [5]，北京的规定也要求至少提前 30 天（即入境后 30 天内）办理 [6]。由于您未说明所在城市，具体截止日期请以您所在城市的出入境管理部门为准。",
+    "cited": [
+      5,
+      6
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 696,
+    "totalMs": 2309
+  },
+  {
+    "id": "rp-extend-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "How long before my residence permit expires should I apply to extend it?",
+    "answer": "You must apply to extend your residence permit at least 30 days before its expiration date [3][4][5]. \n\n*Note: If you are in Nanning, Guangxi Medical University suggests applying within one month of expiration [1], while Guangxi University notes a processing time of 10 working days [2]. Please confirm the specific deadline and required documents with your local international office.*",
+    "cited": [
+      3,
+      4,
+      5,
+      1,
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 614,
+    "totalMs": 1868
+  },
+  {
+    "id": "rp-extend-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Combien de temps avant l'expiration de mon permis de séjour dois-je demander sa prolongation ?",
+    "answer": "Selon la règle nationale, vous devez demander une prolongation 7 jours avant l'expiration de votre visa [1]. Cependant, pour les étudiants à Nanning, il est spécifié qu'il faut faire la demande un mois avant l'expiration du permis de séjour [2]. Pour Beijing, la règle exige de déposer la demande au moins 30 jours avant l'expiration [6]. Veuillez confirmer avec votre bureau international pour connaître la procédure exacte dans votre ville.",
+    "cited": [
+      1,
+      2,
+      6
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 604,
+    "totalMs": 2108
+  },
+  {
+    "id": "rp-extend-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "قبل كم من الوقت من انتهاء تصريح الإقامة يجب أن أطلب تمديده؟",
+    "answer": "يجب عليك تقديم طلب تمديد تصريح إقامتك قبل شهر واحد من تاريخ انتهائه [1]. كما تنص القاعدة الوطنية على ضرورة التقديم قبل 7 أيام من انتهاء مدة الإقامة المحددة في التأشيرة [2]. يرجى التأكد مع مكتبك الدولي للتأكد من المواعيد النهائية المحلية.",
+    "cited": [
+      1,
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 577,
+    "totalMs": 1544
+  },
+  {
+    "id": "rp-extend-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "居留许可到期前多久需要申请延期？",
+    "answer": "根据官方文件，外国人在中国居留许可到期前**30 天**内需要提交延期申请 [1][5]。如果未能在有效期内完成延期且申请被拒，外国人必须在居留证件到期前离开中国 [1]。建议您向所在城市的国际办公室确认具体流程。",
+    "cited": [
+      1,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 609,
+    "totalMs": 1565
+  },
+  {
+    "id": "nanning-extend-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "In Nanning, how early do students need to extend their residence permit?",
+    "answer": "Students must secure their residence permit extension at least one week before the expiration of the permits [1]. Additionally, students are advised to apply for an extension before one month from the expiration date [5]. Please confirm these timelines with your university's international office.",
+    "cited": [
+      1,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 618,
+    "totalMs": 1412
+  },
+  {
+    "id": "nanning-extend-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "À Nanning, combien de temps à l'avance les étudiants doivent-ils prolonger leur permis de séjour ?",
+    "answer": "Les étudiants doivent demander une prolongation de leur permis de séjour au moins **une semaine** avant son expiration [3]. Ils doivent également déposer la demande au Bureau de l'administration de l'entrée et de la sortie de Nanning au moins un mois avant l'expiration du permis [2].",
+    "cited": [
+      3,
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 558,
+    "totalMs": 1501
+  },
+  {
+    "id": "nanning-extend-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "في نانينغ، قبل كم من الوقت يجب على الطلاب تمديد تصريح الإقامة؟",
+    "answer": "يجب على الطلاب في نانينغ التقدم بطلب لتمديد تصريح الإقامة قبل شهر واحد من تاريخ انتهاء التصريح [2]. يُنصح أيضًا بالحصول على التمديد قبل أسبوع واحد على الأقل من انتهاء التصريح، مع الحصول على إشعار من كلية التعليم الدولي [1].",
+    "cited": [
+      2,
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 636,
+    "totalMs": 1547
+  },
+  {
+    "id": "nanning-extend-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "在南宁，学生需要提前多久办理居留许可延期？",
+    "answer": "在南宁，学生必须在居留许可到期前至少 1 周（即一个月前）办理延期 [1]。如果居留许可过期未续期，将被视为非法居留并面临处罚 [1]。建议学生在学期期间处理签证问题，假期期间不办理 [1]。\n\n请向您的国际办公室确认具体截止日期和流程。",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 617,
+    "totalMs": 1749
+  },
+  {
+    "id": "fee-1y-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "How much does a residence permit valid for less than one year cost?",
+    "answer": "A residence permit valid for no more than one year costs CNY 400 [2].",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 691,
+    "totalMs": 1005
+  },
+  {
+    "id": "fee-1y-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Combien coûte un permis de séjour valable moins d'un an ?",
+    "answer": "Un permis de séjour valide pour un an ou moins coûte 400 RMB [6].",
+    "cited": [
+      6
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 718,
+    "totalMs": 1035
+  },
+  {
+    "id": "fee-1y-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "كم تبلغ رسوم تصريح الإقامة الصالح لأقل من سنة؟",
+    "answer": "رسوم تصريح الإقامة الصالح لأقل من سنة هي 400 يوان صيني [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 724,
+    "totalMs": 1059
+  },
+  {
+    "id": "fee-1y-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "有效期不到一年的居留许可要多少钱？",
+    "answer": "官方文件中未提及有效期不到一年的居留许可的具体费用，建议咨询当地国际办公室或出入境管理部门。",
+    "cited": [],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 666,
+    "totalMs": 999
+  },
+  {
+    "id": "fee-3y-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What is the fee for a residence permit valid for one to three years?",
+    "answer": "The fee for a residence permit valid for 1-3 years is CNY 800 [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 713,
+    "totalMs": 1076
+  },
+  {
+    "id": "fee-3y-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quel est le tarif d'un permis de séjour valable de un à trois ans ?",
+    "answer": "Le tarif pour un permis de séjour valable de un à trois ans est de 800 RMB [5].",
+    "cited": [
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 695,
+    "totalMs": 1078
+  },
+  {
+    "id": "fee-3y-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ما رسوم تصريح الإقامة الصالح من سنة إلى ثلاث سنوات؟",
+    "answer": "لا توجد معلومات في الوثائق الرسمية عن الرسوم المحددة لتصريح الإقامة الصالح من سنة إلى ثلاث سنوات، حيث تذكر الوثائق فقط رسومًا لتصاريح محددة (مثل 1000 يوان للصلاحية من 3-5 سنوات [4]). يُنصح بسؤال مكتب الجامعة الدولي للحصول على تفاصيل دقيقة حول الرسوم في نانجينغ.",
+    "cited": [
+      4
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 698,
+    "totalMs": 1869
+  },
+  {
+    "id": "fee-3y-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "有效期一到三年的居留许可收费多少？",
+    "answer": "根据规定，有效期为一至三年的居留许可收费为人民币 800 元 [1]。",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 745,
+    "totalMs": 1096
+  },
+  {
+    "id": "processing-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "How long does it take for the exit-entry office to decide on a residence permit application?",
+    "answer": "The official documents provided do not specify the exact number of days or weeks required for the exit-entry office to make a decision on a residence permit application. They only state that eligible applicants will receive an acceptance receipt and the decision will be made within the receipt's validity period [6]. You should confirm the specific processing time with your university's international office.",
+    "cited": [
+      6
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 615,
+    "totalMs": 1728
+  },
+  {
+    "id": "processing-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Combien de temps faut-il au bureau des entrées et sorties pour statuer sur une demande de permis de séjour ?",
+    "answer": "Selon la règle nationale, les délais normaux de traitement sont de 15 jours ouvrables [1]. Cependant, pour les étudiants venant en Chine dans le cadre du développement de projets clés ou de la coopération importante (Initiative Belt and Road), ce délai peut être réduit à 5 jours ouvrables sur demande [1]. À Shanghai, la décision est prise dans le délai de validité du reçu d'acceptation délivré au demandeur [2]. Veuillez confirmer ces délais avec votre bureau international.",
+    "cited": [
+      1,
+      2
+    ],
+    "grounded": false,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 625,
+    "totalMs": 2284
+  },
+  {
+    "id": "processing-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "كم من الوقت يستغرق مكتب الدخول والخروج للبت في طلب تصريح الإقامة؟",
+    "answer": "وفقًا للقواعد الوطنية، يمكن تقليل وقت إصدار وثائق تصريح الإقامة من 15 إلى 5 أيام عمل للأجانب الذين يحتاجون إلى الإقامة في الصين لأسباب تتعلق بالمشاريع الرئيسية أو التعاون المهم تحت مبادرة الحزام والطريق [1]. كما يمكن للأجانب الموهوبين وأعضاء مجموعات الابتكار العاملين في قطاعات رئيسية أن يطالبوا بتصاريح إقامة سارية لمدة لا تزيد عن 5 سنوات [2]. بالنسبة للطلاب الأجانب المتميزين الذين حصلوا على درجة البكالوريوس أو ما يعادلها من جامعات رئيسية في الصين، يمكنهم تقديم طلبات لتصاريح إقامة سارية لمدة 2-5 سنوات [3]. يُنصح بالتحقق مع مكتب الشؤون الدولية في الجامعة للتأكد من الإجراءات المحددة في نanning.",
+    "cited": [
+      1,
+      2,
+      3
+    ],
+    "grounded": false,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 589,
+    "totalMs": 3160
+  },
+  {
+    "id": "processing-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "出入境管理部门审批居留许可申请需要多长时间？",
+    "answer": "根据官方文件，出入境管理部门处理居留许可申请的常规时限为 15 个工作日 [2]。对于符合“一带一路”倡议关键建设项目、重要合作及重大项目的外籍人员及其配偶和未成年子女，经提供相关支持材料并提出申请后，该时限可缩短至 5 个工作日 [2]。\n\n请注意，具体办理时长可能因所在城市（如南宁或北京）的当地政策而有所不同，建议咨询您所在城市的国际学生办公室以获取准确信息。",
+    "cited": [
+      2
+    ],
+    "grounded": false,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 621,
+    "totalMs": 2215
+  },
+  {
+    "id": "nanning-address-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What is the address of the Exit-Entry Administration in Nanning?",
+    "answer": "The address of the Division of Entry-Exit Administration, Nanning Municipal Public Security Bureau is No.33, Yu Dong Avenue, Liang Qing District [1][5].",
+    "cited": [
+      1,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 648,
+    "totalMs": 1222
+  },
+  {
+    "id": "nanning-address-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quelle est l'adresse du bureau des entrées et sorties à Nanning ?",
+    "answer": "L'adresse du bureau des entrées et sorties à Nanning est le No.33, Yu Dong Avenue, Liang Qing District [2][3].",
+    "cited": [
+      2,
+      3
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 762,
+    "totalMs": 1294
+  },
+  {
+    "id": "nanning-address-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ما هو عنوان إدارة الدخول والخروج في نانينغ؟",
+    "answer": "عنوان إدارة الدخول والخروج في نانينغ هو: رقم 33، شارع يودونغ، منطقة ليانغqing (No.33, Yu Dong Avenue, Liang Qing District) [2][3].",
+    "cited": [
+      2,
+      3
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 674,
+    "totalMs": 1420
+  },
+  {
+    "id": "nanning-address-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "南宁出入境管理部门的地址在哪里？",
+    "answer": "在南宁，外国学生办理临时住宿登记需前往滨湖派出所（地址：桃源路 88 号，位于李克龙超市对面）[1]。如需办理签证或居留许可相关的体检，可前往广西卫生检疫局（地址：南宁市竹溪路 24 号，靠近青山市场）[1]。请注意，具体办公时间和费用可能以最新公告为准 [1]。建议向学校国际办公室确认具体流程。",
+    "cited": [
+      1
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 720,
+    "totalMs": 2234
+  },
+  {
+    "id": "work-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Can I work part-time or do an internship while holding a student residence permit?",
+    "answer": "Yes, you can work part-time or do an internship while holding a student residence permit, but you must first get approval from your school and have your residence permit annotated with the specific location and duration of the work or internship.\n\nIn Shanghai, students intending to work part-time or undertake an internship outside the school must submit approval documents from their school and internship institution to the local exit and entry bureau to add an 'Internship' remark on their residence permit [2]. Students whose permits do not include this remark are not permitted to work or intern outside the school [2].\n\nIn Beijing, a foreigner holding a residence permit for study shall not engage in any off-campus work-study or internship unless the information prescribed (location and duration) is specified in their residence permit after approval from the school [3]. To apply, you need a certification letter on receiving the applicant in internship or a contract of internship that includes personal information, the name of your college, the term of internship, and job description [5].\n\nPlease confirm the specific requirements and process with your university's international office, as rules may vary by city.",
+    "cited": [
+      2,
+      3,
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 662,
+    "totalMs": 4189
+  },
+  {
+    "id": "work-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Puis-je travailler à temps partiel ou faire un stage avec un permis de séjour étudiant ?",
+    "answer": "En Chine, les règles sur le travail à temps partiel et les stages dépendent de la ville où vous étudiez :\n\n**À Shanghai :**\nLes étudiants titulaires d'un permis de séjour pour des études qui souhaitent travailler à temps partiel ou effectuer un stage en dehors de l'école doivent soumettre des documents d'approbation de leur école et de l'institution de stage au bureau local de la sortie et de l'entrée. Le permis sera alors annoté pour indiquer l'emplacement et la durée du travail à temps partiel ou du stage [2]. Les étudiants dont les permis ne comportent pas cette mention ne sont pas autorisés à travailler ou à faire un stage en dehors de l'école [2].\n\n**À Nanning :**\nLes documents fournis dans les passages officiels pour Nanning concernent principalement la demande initiale du permis de séjour et ne contiennent pas d'informations spécifiques sur les conditions de travail à temps partiel ou de stages [1].\n\n**À Pékin :**\nLes documents fournis pour Pékin ne mentionnent pas explicitement les règles concernant le travail à temps partiel ou les stages [5][6].\n\nVeuillez confirmer ces informations avec votre bureau international, car les règles peuvent varier selon la ville et l'université.",
+    "cited": [
+      2,
+      1,
+      5,
+      6
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 632,
+    "totalMs": 4807
+  },
+  {
+    "id": "work-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "هل يمكنني العمل بدوام جزئي أو القيام بتدريب وأنا أحمل تصريح إقامة طالب؟",
+    "answer": "نعم، ولكن يجب عليك أولاً الحصول على ملاحظات خاصة في تصريح إقامتك من وزارة الأمن العام بعد موافقة جامعتك [5]. إذا لم يكن هناك ملاحظة \"Internship\" أو \"Part-time job\" في تصريح إقامتك، فلا يُسمح لك بالعمل أو التدريب خارج الجامعة [6]. للحصول على هذه الملاحظات، يجب تقديم موافقة من جامعتك ومؤسسات التدريب إلى مكتب الهجرة المحلي [6]. تأكد دائماً من مكتب الشؤون الدولية في جامعتك للتأكد من الإجراءات المحددة والمواعيد النهائية.",
+    "cited": [
+      5,
+      6
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 611,
+    "totalMs": 2391
+  },
+  {
+    "id": "work-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "持学习类居留许可可以兼职或实习吗？",
+    "answer": "根据提供的官方文件，其中**没有直接说明**持有学习类居留许可是否可以兼职或实习的具体规定。建议您咨询所在大学的国际学生办公室以获取准确信息。",
+    "cited": [],
+    "grounded": false,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 621,
+    "totalMs": 1179
+  },
+  {
+    "id": "temp-registration-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Where and how quickly must I register my temporary residence after arriving in Nanning?",
+    "answer": "In Nanning, you must register your temporary residence at the Local police station, Bin Hu branch (Address: 88 Tao Yuan Rd, Nanning) [1]. You should complete this registration within 30 days of arrival, as this is the standard requirement for applying for a Residence Permit after arriving in China [5]. Please confirm the specific deadline and any local variations with your university's international office.",
+    "cited": [
+      1,
+      5
+    ],
+    "grounded": true,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 327,
+    "totalMs": 1634
+  },
+  {
+    "id": "temp-registration-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Où et dans quel délai dois-je faire l'enregistrement de résidence temporaire après mon arrivée à Nanning ?",
+    "answer": "À Nanning, vous devez vous rendre à la station de police locale, succursale Bin Hu (adresse : 88 Tao Yuan Rd, Nanning), pour enregistrer votre résidence temporaire [3].",
+    "cited": [
+      3
+    ],
+    "grounded": true,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 640,
+    "totalMs": 1309
+  },
+  {
+    "id": "temp-registration-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "أين وخلال كم من الوقت يجب أن أسجل إقامتي المؤقتة بعد وصولي إلى نانينغ؟",
+    "answer": "يجب عليك التسجيل في الإقامة المؤقتة لدى مكتب الشرطة المحلي (فرع بين هو) خلال 30 يومًا من الوصول إلى الصين [1].  \nالعنوان: شارع تاو يوان رقم 88، نانينغ (مقابل سوبرماركت لي كيه لونج) [2].  \nيمكنك الذهاب بالسيارة أو الحافلة رقم 10 أو 32، أو المشي لمدة 15 دقيقة من الجامعة [2].",
+    "cited": [
+      1,
+      2
+    ],
+    "grounded": true,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 698,
+    "totalMs": 2249
+  },
+  {
+    "id": "temp-registration-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "到南宁后，我要在多长时间内、去哪里办理临时住宿登记？",
+    "answer": "在南宁，学生需要在抵达中国后的 30 天内自行前往当地派出所（滨湖分局）办理临时住宿登记 [3]。该机构地址为：南宁市桃源路 88 号（利客隆超市对面），也可乘坐 10 路或 32 路公交车、打车或步行约 15 分钟到达 [1]。\n\n请记得携带有效护照和居留许可前往办理，并建议提前联系学校国际学生办公室确认具体要求。",
+    "cited": [
+      3,
+      1
+    ],
+    "grounded": true,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 677,
+    "totalMs": 2259
+  },
+  {
+    "id": "medical-nanning-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Where do I do the medical examination in Nanning and how much does it cost?",
+    "answer": "In Nanning, you can take the medical examination at the Inspection Quarantine Bureau of Guangxi Health located at 24 Zhu Xi Rd, next to Qing Shan Market [1]. The fee is CNY295.00 per time, though you should check for any latest announcements regarding fee changes [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 677,
+    "totalMs": 1704
+  },
+  {
+    "id": "medical-nanning-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Où faire l'examen médical à Nanning et combien coûte-t-il ?",
+    "answer": "À Nanning, vous devez passer votre examen médical au Centre d'inspection de quarantaine du Bureau de la santé du Guangxi, situé au 24 rue Zhu Xi (à côté du marché Qing Shan) [1]. Le coût est de 295 RMB par fois, bien que les frais puissent changer selon les annonces récentes du centre [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 637,
+    "totalMs": 1855
+  },
+  {
+    "id": "medical-nanning-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "أين أجري الفحص الطبي في نانينغ وكم تكلفته؟",
+    "answer": "في ناننينغ، يجب عليك إجراء الفحص الطبي في مركز فحص الكوارنتين التابع لإدارة الصحة في غوانغشي (موقعه: شارع تشو شي رقم 24، ناننينغ، بجانب سوق تشينغ شان) [1]. تكلفة هذا الفحص هي 295 يوان صيني لكل مرة [1].\n\nيرجى التأكد من أي تغييرات في الرسوم من خلال الإعلانات الأخيرة لمركز فحص الكوارنتين [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 371,
+    "totalMs": 1928
+  },
+  {
+    "id": "medical-nanning-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "在南宁去哪里体检？费用是多少？",
+    "answer": "在南宁，您可以前往广西医科大学的体检中心进行体检：\n- **地址**：南宁市朱 Xi 路 24 号（青衫市场旁）[1]\n- **联系电话**：5315345 [1]\n- **办公时间**：上午 8:00 至中午 12:00 [1]\n- **费用**：每次人民币 295 元 [1]\n\n请注意，具体费用可能会根据体检中心的最新公告有所调整 [1]。建议您在前往之前再次确认相关信息。",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 894,
+    "totalMs": 2818
+  },
+  {
+    "id": "change-info-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "I got a new passport. How many days do I have to update my residence permit?",
+    "answer": "You must apply to change your registered information within 10 days after the change takes place [1][4]. Please confirm the specific office and procedure with your university's international office.",
+    "cited": [
+      1,
+      4
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 590,
+    "totalMs": 1171
+  },
+  {
+    "id": "change-info-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "J'ai un nouveau passeport. Combien de jours ai-je pour mettre à jour mon permis de séjour ?",
+    "answer": "Vous avez 10 jours pour demander la modification de votre permis de séjour après le changement de passeport [5]. Assurez-vous de confirmer cette deadline avec votre bureau international, car les règles peuvent varier selon la ville.",
+    "cited": [
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 613,
+    "totalMs": 1359
+  },
+  {
+    "id": "change-info-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "حصلت على جواز سفر جديد. كم يومًا لدي لتحديث تصريح الإقامة؟",
+    "answer": "لا توجد معلومات في الوثائق الرسمية المتاحة تحدد عدد الأيام المحددة لتجديد تأشيرة الإقامة عند استبدال الجواز الجديد، حيث تركز الوثائق المذكورة على متطلبات تغيير نوع التأشيرة أو تمديد مدة الإقامة بناءً على الغرض من الزيارة. يُنصح بالتواصل مع مكتب الشؤون الدولية في جامعتك للتأكد من المواعيد النهائية والإجراءات المحددة في نانجينغ أو أي مدينة أخرى.",
+    "cited": [],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 701,
+    "totalMs": 2125
+  },
+  {
+    "id": "change-info-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "我换了新护照，需要在几天内更新居留许可信息？",
+    "answer": "根据中国出入境管理相关规定，外国人在中国境内更换护照后，属于变更个人信息的情形。您需要在原居留许可有效期届满前**30 天**向居住地县级以上公安机关出入境管理部门提交申请 [5]。请准备好新护照及相关的证明材料前往办理。\n\n（注：具体所需材料可能因城市而异，建议咨询当地国际学生办公室确认细节。）",
+    "cited": [
+      5
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 648,
+    "totalMs": 1854
+  },
+  {
+    "id": "lost-passport-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What should I do if I lose my passport and residence permit?",
+    "answer": "If you lose your passport and residence permit, follow these steps based on the official documents:\n\n1. **Report the loss immediately**: Inform the College of International Education and the Department of Entry & Exit Administration (Nanning Public Security Bureau) right away [1].\n2. **Obtain a certification for the lost passport**: Get an official certificate confirming your passport was lost [1][2].\n3. **Apply for a new passport**: Contact your embassy or consulate in China to apply for a replacement passport [1].\n4. **Re-apply for a residence permit**: Submit your new passport, the loss certification, and other required documents to the Department of Entry & Exit Administration of Nanning Public Security Bureau to get a new residence permit issued [1][2].\n5. **Update personal information**: Once you have secured your new passport, inform the College of International Education so they can update your records [1].\n\nPlease confirm these steps with your university's international office to ensure compliance with local requirements.",
+    "cited": [
+      1,
+      2
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 587,
+    "totalMs": 3891
+  },
+  {
+    "id": "lost-passport-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Que dois-je faire si je perds mon passeport et mon permis de séjour ?",
+    "answer": "Si vous perdez votre passeport et votre permis de séjour, voici les étapes à suivre selon les documents officiels :\n\n1.  Informez immédiatement le Collège d'éducation internationale et le Département de l'administration des entrées et sorties de la Nanning Public Security Bureau [1].\n2.  Obtenez un certificat attestant la perte du passeport [1].\n3.  Demandez un nouveau passeport à votre ambassade ou consulat en Chine [1].\n4.  Demandez un nouveau permis de séjour au Département de l'administration des entrées et sorties de la Nanning Public Security Bureau [1].\n5.  Si le permis de séjour est perdu, endommagé ou volé, vous devez soumettre un certificat de déclaration de perte du passeport ou une note de l'ambassade/consulat du pays de résidence en Chine, ainsi que le nouveau passeport ou d'autres documents de voyage internationaux pour obtenir un nouveau permis de séjour [4].\n\nVeuillez confirmer ces démarches avec votre bureau international.",
+    "cited": [
+      1,
+      4
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 658,
+    "totalMs": 4151
+  },
+  {
+    "id": "lost-passport-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ماذا أفعل إذا فقدت جواز سفري وتصريح الإقامة؟",
+    "answer": "إذا فقدت جواز سفرك وتصريح الإقامة، اتبع الخطوات التالية:\n\n1. **أبلغ قسم التعليم الدولي فوراً**: يجب عليك إبلاغ كلية التعليم الدولي (College of International Education) في جامعة غوانغشي الطبية في ناننينغ على الفور [2].\n2. **احصل على شهادة فقدان الجواز**: قم بالحصول على شهادة تفيد بفقدان الجواز من إدارة الدخول والخروج التابعة لمكتب الأمن العام في ناننينغ [2].\n3. **اطلب جوازاً جديداً**: توجه إلى سفارة أو قنصلية بلدك للحصول على جواز سفر جديد [2].\n4. **اطلب تصريح إقامة جديد**: بعد الحصول على الجواز الجديد، اطلب إصدار تصريح إقامة جديد من إدارة الدخول والخروج التابعة لمكتب الأمن العام في ناننينغ [2].\n5. **تحديث المعلومات الشخصية**: بمجرد تأمين الجواز الجديد، يجب عليك إبلاغ كلية التعليم الدولي لتحديث معلوماتك الشخصية [2].\n\nتأكد أيضاً من تقديم أي مستندات إضافية مطلوبة حسب اللوائح الوطنية لإعادة إصدار تصريح الإقامة المفقود أو التالف [4]. تأكد من مواعيد التسليم المحددة مع مكتبك الدولي لتجنب أي تأخير في إجراءاتك.",
+    "cited": [
+      2,
+      4
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 728,
+    "totalMs": 4850
+  },
+  {
+    "id": "lost-passport-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "护照和居留许可丢了怎么办？",
+    "answer": "官方文件中未包含关于“护照和居留许可丢失”的具体处理步骤、所需材料或办理地点。建议您直接联系所在大学的国际学生办公室，或前往当地出入境管理部门咨询具体流程。",
+    "cited": [],
+    "grounded": false,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 673,
+    "totalMs": 1306
+  },
+  {
+    "id": "receipt-stay-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Can I stay in China legally while my passport is held for the residence permit application?",
+    "answer": "Yes, you may legally stay in China while your passport or other travel documents are held for processing a visa or residence permit application by presenting an acceptance receipt [3]. This legal status applies during the period when the competent authority deems it appropriate to issue the permit [2]. You can also lawfully reside within China's territory with the application receipt notice while your documents are under custody [4]. However, arriving too early may result in insufficient time to complete the residence permit application if you do not have an enrollment certificate yet [6]. Please confirm specific procedures with your university's international office.",
+    "cited": [
+      3,
+      2,
+      4,
+      6
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 666,
+    "totalMs": 2604
+  },
+  {
+    "id": "receipt-stay-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Puis-je rester légalement en Chine pendant que mon passeport est retenu pour la demande de permis de séjour ?",
+    "answer": "Oui, vous pouvez rester légalement en Chine tant que votre passeport ou autre document de voyage international est retenu pour le traitement de votre demande de visa ou de permis de séjour, à condition de présenter le reçu d'acceptation [3]. Vous pouvez également légalement séjourner et résider dans le territoire chinois en présentant le reçu de notification de la demande pendant que votre passeport ou tout autre document de voyage est sous la garde légale du département de l'administration de la sortie-entrée pour le traitement du visa [4]. Pendant la période où votre passeport ou tout autre document de voyage international est retenu pour le traitement du permis de séjour, vous pouvez légalement rester en Chine avec le reçu d'acceptation [5].\n\nVeuillez confirmer ces détails avec votre bureau international à l'université.",
+    "cited": [
+      3,
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 634,
+    "totalMs": 3399
+  },
+  {
+    "id": "receipt-stay-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "هل يمكنني البقاء في الصين بشكل قانوني بينما يُحتجز جواز سفري لمعالجة طلب تصريح الإقامة؟",
+    "answer": "نعم، يمكنك البقاء في الصين بشكل قانوني أثناء احتجاز جواز سفرك لمعالجة طلب تصريح الإقامة أو التأشيرة. [5] [6] ومع ذلك، يجب عليك التأكد من تقديم إشعار قبولك كدليل على حقك في البقاء خلال فترة الاحتجاز. [5] يُنصح بالتواصل مع مكتب الشؤون الدولية في جامعتك للتأكد من الإجراءات المحددة في نانجينغ أو أي مدينة أخرى.",
+    "cited": [
+      5,
+      6
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 686,
+    "totalMs": 2188
+  },
+  {
+    "id": "receipt-stay-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "护照因办理居留许可被收走期间，我可以合法留在中国吗？",
+    "answer": "是的，在护照因办理居留许可而被扣留期间，您可以凭受理回执合法停留在中国。根据北京的规定，当申请人的护照或其他国际旅行证件被出入境管理部门扣留以处理签证或许可申请时，申请人可以凭接受回执在中国境内合法停留和居住 [4]。同样，上海的规定也指出，在申请人的护照或其他旅行证件因签证处理而被出入境管理局部门合法扣押期间，他们可以依法在中国领土内停留和居住 [5]。\n\n请记得确认您所在城市的国际办公室的具体要求，因为规定可能有所不同。",
+    "cited": [
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 666,
+    "totalMs": 2476
+  },
+  {
+    "id": "visa-free-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "I entered China visa-free. Can I apply for a study residence permit directly?",
+    "answer": "No, you cannot apply for a study residence permit directly if you entered China under a visa exemption policy. According to official guidelines, students entering China under a visa exemption policy are not eligible to directly apply for a study visa or residence permit; they must first leave the country and re-enter with an X1 or X2 visa before applying for the permit [3].",
+    "cited": [
+      3
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 717,
+    "totalMs": 1900
+  },
+  {
+    "id": "visa-free-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Je suis entré en Chine sans visa. Puis-je demander directement un permis de séjour pour études ?",
+    "answer": "Non, vous ne pouvez pas demander directement un permis de séjour pour études si vous êtes entré en Chine sous une politique d'exemption de visa. Vous devez d'abord quitter le pays et réentrer avec un visa X1 ou X2 avant de pouvoir faire la demande du permis [5].",
+    "cited": [
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 699,
+    "totalMs": 1671
+  },
+  {
+    "id": "visa-free-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "دخلت الصين بدون تأشيرة. هل يمكنني التقدم مباشرة بطلب تصريح إقامة للدراسة؟",
+    "answer": "لا، لا يمكن التقدم بطلب تصريح إقامة للدراسة مباشرة إذا دخلت الصين بدون تأشيرة، لأن جميع الوثائق المذكورة في النصوص الرسمية تتطلب دخولًا بتأشيرة X1 أو تأشيرات أخرى معتمدة [3][6]. يجب عليك الحصول على تأشيرة الدراسة (X1) من السفارة الصينية في بلدك قبل السفر.\n\nإذا كنت قد حصلت بالفعل على تأشيرة X1، فستحتاج إلى تقديم خطاب من الجامعة يوضح مدة الدراسة وشهادة القبول أو تسجيل الدخول عند التقدم بطلب تصريح الإقامة للطلاب [3][6].",
+    "cited": [
+      3,
+      6
+    ],
+    "grounded": false,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 667,
+    "totalMs": 2632
+  },
+  {
+    "id": "visa-free-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "我是免签入境中国的，可以直接申请学习类居留许可吗？",
+    "answer": "根据提供的官方文件，无法直接回答“免签入境”者是否可以直接申请学习类居留许可，因为现有文档主要规定了持签证入境后需在 30 天内申请居留许可 [5]，或针对毕业创业、就业等特定情况申请私人事务/工作类居留许可 [1][2]。\n\n建议您联系所在大学的国际学生办公室确认具体政策，因为不同城市的出入境管理部门规定可能有所不同。",
+    "cited": [
+      5,
+      1,
+      2
+    ],
+    "grounded": false,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 671,
+    "totalMs": 2085
+  },
+  {
+    "id": "x1-x2-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What is the difference between an X1 and an X2 visa?",
+    "answer": "An X1 visa is for long-term study in China (more than 180 days), while an X2 visa is for short-term study (up to 180 days) [5]. The stay on an X2 visa may be extended for no more than 180 days, but the accumulated extension shall not exceed the original duration of stay specified in the visa [1].",
+    "cited": [
+      5,
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 714,
+    "totalMs": 2115
+  },
+  {
+    "id": "x1-x2-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quelle est la différence entre un visa X1 et un visa X2 ?",
+    "answer": "Un visa X1 est destiné aux études de longue durée en Chine, soit plus de 180 jours [6]. Un visa X2 est destiné aux études à court terme en Chine, jusqu'à 180 jours [6]. Le titulaire d'un visa X2 doit soumettre un certificat d'études actuel émis par une institution éducative ou de formation située sur le territoire chinois [1].",
+    "cited": [
+      6,
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 339,
+    "totalMs": 1699
+  },
+  {
+    "id": "x1-x2-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ما الفرق بين تأشيرة X1 وتأشيرة X2؟",
+    "answer": "تأشيرة X1 مخصصة للدراسة طويلة الأجل في الصين لأكثر من 180 يوماً، بينما تأشيرة X2 مخصصة للدراسة قصيرة الأجل لمدة تصل إلى 180 يوماً [5].",
+    "cited": [
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 317,
+    "totalMs": 1110
+  },
+  {
+    "id": "x1-x2-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "X1签证和X2签证有什么区别？",
+    "answer": "根据提供的官方文件，X1 和 X2 签证的主要区别在于学习时长：\n\n*   **X1 签证**：用于在中国进行长期学习，通常指超过 180 天的情况 [5]。持有 X1 签证的外国人入境后需提交学校出具的学期证明和录取通知书以申请学生类居留许可 [3][5]。\n*   **X2 签证**：用于在中国进行短期学习，时长为 180 天或以下 [5]。持有 X2 签证者每次停留时间不得超过 180 天，且累计延期不得超过签证规定的原始停留期限 [2]。\n\n此外，关于变更签证类型的规定：\n*   若要将签证变更为 S2（探亲），需提交邀请信、居留许可及亲属关系证明 [1]。\n*   若要将签证变更为 X2（学习），需提交教育机构出具的官方信函和入学/注册证书，且可签发有效期不超过一年、停留期不超过 180 天的零次、单次或双次入境签证 [1]。\n\n请注意，以上信息基于全国通用规则及上海指南，具体执行细节可能因所在城市而异，建议咨询当地国际办公室确认。",
+    "cited": [
+      5,
+      3,
+      2,
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 694,
+    "totalMs": 4905
+  },
+  {
+    "id": "health-cert-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Do I need a health certificate to apply for a residence permit?",
+    "answer": "Yes, you generally need a health certificate if your residence permit is valid for more than one year.\n\nAccording to national rules, applicants for a residence permit with a validity period of above 1 year must submit a health certificate issued by the local health and quarantine authority or a health and medical institution above county level [1]. This certificate must certify that the applicant does not have serious mental disorders, tuberculosis, or other infectious diseases which may potentially cause substantial hazard to public health [1].\n\nSpecific cities also require this:\n*   In Nanning, international scholars holding Z or R visas must submit a Physical Examination Verification issued by the Guangxi International Travel Healthcare Center as part of their application [3].\n*   In Shanghai, a health certificate is required for residence permits with a validity period of more than one year [6].\n\nIf you are applying for a permit valid for no more than one year (e.g., for medical assistance or private affairs), the documents listed in national rules do not explicitly require a health certificate [4]. However, please confirm your specific requirements and deadlines with your university's international office.",
+    "cited": [
+      1,
+      3,
+      6,
+      4
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 709,
+    "totalMs": 4341
+  },
+  {
+    "id": "health-cert-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Ai-je besoin d'un certificat médical pour demander un permis de séjour ?",
+    "answer": "Oui, selon les règles nationales et celles spécifiques à Nanning, un certificat médical est requis pour obtenir un permis de séjour valide plus d'un an [1]. Ce document doit certifier que vous ne souffrez pas de troubles mentaux graves, de tuberculose ou d'autres maladies infectieuses dangereuses pour la santé publique [1].\n\nSi votre demande concerne l'Université Guangxi à Nanning, le certificat médical spécifique requis est le « Physical Examination Verification » délivré par le Guangxi International Travel Healthcare Center [2]. Pour les étudiants à l'Université Médicale de Guangxi (Nanning), vous devez également fournir un certificat médical lors de la demande [4].\n\nEn revanche, si vous êtes à Shanghai, un certificat médical émis par une autorité sanitaire locale ou un établissement de santé est obligatoire pour les permis de séjour validés plus d'un an [6]. À Pékin, les étudiants majeurs (plus de 18 ans) demandant un permis valide plus d'un an doivent fournir un Certificat de Vérification des Enregistrements Médicaux du Personnel Étranger [5].\n\nVeuillez confirmer ces exigences avec votre bureau international à l'arrivée.",
+    "cited": [
+      1,
+      2,
+      4,
+      6,
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 667,
+    "totalMs": 4607
+  },
+  {
+    "id": "health-cert-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "هل أحتاج إلى شهادة صحية لطلب تصريح الإقامة؟",
+    "answer": "نعم، إذا كنت تطلب تصريح إقامة بصلاحية تزيد عن سنة، فيجب عليك تقديم شهادة صحية صادقة عن هيئة الصحة المحلية أو مؤسسة طبية معتمدة [1][5]. هذه الشهادة تؤكد أنك لا تعاني من اضطرابات عقلية خطيرة أو السل أو أمراض معدية أخرى قد تشكل خطراً على الصحة العامة [1].",
+    "cited": [
+      1,
+      5
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 701,
+    "totalMs": 1797
+  },
+  {
+    "id": "health-cert-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "申请居留许可需要健康证明吗？",
+    "answer": "根据官方文件，申请有效期超过一年的居留许可通常需要提交健康证明 [1]。具体规定如下：\n\n*   **适用情况**：当外国人申请有效期在一年以上的居留许可时，必须提交由当地卫生检疫机构或县级以上医疗机构出具的《外国人体格检查记录》（健康证明）[1][4]。\n*   **健康要求**：该证明需确认申请人没有严重的精神障碍、结核病或其他可能危害公共健康的传染病 [1]。\n*   **有效期**：在北京的规定中，该体检证明自签发之日起有效期为 6 个月 [4]。\n*   **提交方式**：申请人通常需亲自前往公安机关出入境管理部门办理并提交相关材料 [3]。\n\n请向所在城市的国际学生办公室确认具体的体检机构名单和预约流程。",
+    "cited": [
+      1,
+      4,
+      3
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 707,
+    "totalMs": 3337
+  },
+  {
+    "id": "x2-extend-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Can I extend my stay on an X2 visa, and for how long?",
+    "answer": "Yes, you can extend your stay on an X2 visa. You must submit a current study certificate issued by an education or training institution within China [1]. The stay may be extended for no more than 180 days [1]. Please confirm the specific deadline and process with your university's international office.",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 736,
+    "totalMs": 1752
+  },
+  {
+    "id": "x2-extend-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Puis-je prolonger mon séjour avec un visa X2, et pour combien de temps ?",
+    "answer": "Oui, vous pouvez prolonger votre séjour avec un visa X2. Vous devez soumettre un certificat d'étude actuel émis par une institution éducative ou de formation en Chine [2]. La prolongation du séjour peut être accordée pour une durée maximale de 180 jours [2]. Notez que la prolongation cumulative ne doit pas dépasser la durée initiale spécifiée sur le visa [2]. Veuillez confirmer ces détails avec votre bureau international.",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 676,
+    "totalMs": 2294
+  },
+  {
+    "id": "x2-extend-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "هل يمكنني تمديد إقامتي بتأشيرة X2، ولأي مدة؟",
+    "answer": "نعم، يمكنك تمديد إقامتك مع تأشيرة X2 لمدة لا تزيد عن 180 يومًا [2]. يجب عليك تقديم شهادة دراسة حديثة صادرة عن مؤسسة تعليمية أو تدريبية داخل الصين [2]. تذكر أن إجمالي فترة التمديد المتراكم لا يمكن أن يتجاوز المدة الأصلية للإقامة المحددة في التأشيرة [2]. يُنصح بالتحقق مع مكتبك الدولي للتأكد من الإجراءات المحلية.",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 337,
+    "totalMs": 1840
+  },
+  {
+    "id": "x2-extend-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "X2签证可以延长停留期吗？最多能延长多久？",
+    "answer": "是的，持有 X2 签证的留学生可以申请延长停留期。根据规定，X2 签证持有人的停留期最多可延长 180 天 [2]。此外，累计延长的停留时间不得超过签证上原本规定的停留期限 [2]。",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 666,
+    "totalMs": 1567
+  },
+  {
+    "id": "bank-account-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What documents do I need to open a bank account in China?",
+    "answer": "To open a bank account in China, you generally need your passport or other valid IDs [1]. You can open an account at major banks such as ICBC, ABC, BOC, CCB, and BOCOM [1]. \n\nIf you are applying in Beijing, the specific requirements include verifying your identity documents (such as a Passport or Foreigner's Permanent Residence Card) and proving your willingness to have an account [3]. Banks may also require additional supporting documents like tax payment certificates, utility bills, or other ID documents with photos if there is difficulty in verifying your identity [4][5].\n\nPlease confirm the exact document requirements with your local bank or university international office, as specific rules can vary by city.",
+    "cited": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 710,
+    "totalMs": 3076
+  },
+  {
+    "id": "bank-account-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quels documents me faut-il pour ouvrir un compte bancaire en Chine ?",
+    "answer": "Pour ouvrir un compte bancaire en Chine, vous pouvez utiliser votre passeport ou d'autres pièces d'identité valides auprès de n'importe quel guichet bancaire proche, comme la Banque industrielle et commerciale de Chine (ICBC), la Banque agricole de Chine (ABC), la Banque de Chine (BOC), la Banque chinoise de construction (CCB) ou la Banque des communications de Chine (BOCOM) [1].\n\nLes documents d'identité acceptés pour les ressortissants étrangers incluent généralement le passeport ou une carte de résidence permanente pour étrangers [6]. D'autres pièces d'identité peuvent être requises si l'institution bancaire a du mal à vérifier votre identité avec les documents valides fournis [4]. Des documents supplémentaires comme des certificats de paiement d'impôts, des factures d'eau/électricité/gaz ou d'autres bons fiscaux peuvent également être demandés selon les cas [5].\n\nVeuillez confirmer la liste exacte des documents requis auprès du bureau international de votre université ou directement au guichet bancaire choisi.",
+    "cited": [
+      1,
+      6,
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 700,
+    "totalMs": 4264
+  },
+  {
+    "id": "bank-account-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ما المستندات التي أحتاجها لفتح حساب بنكي في الصين؟",
+    "answer": "يمكنك فتح حساب بنكي في الصين باستخدام جواز سفرك أو هوية أخرى صالحة في أي فرع بنكي قريب، مثل بنك الصين الصناعي (ICBC) أو بنك الصين الزراعي (ABC) [1]. قد يطلب البنك تقديم مستندات داعمة إضافية إذا كانت هناك صعوبة في التحقق من هويتك بدقة [4]. بالنسبة للأفراد العالقين خارج البلاد، يمكن أن تشمل المستندات الداعمة جواز السفر أو بطاقة الإقامة الدائمة للأجانب، بالإضافة إلى رخصة قيادة السيارة أو وثائق الهوية المرفقة بصور شخصية [4][5].",
+    "cited": [
+      1,
+      4,
+      5
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 699,
+    "totalMs": 2586
+  },
+  {
+    "id": "bank-account-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "在中国开银行账户需要什么证件？",
+    "answer": "根据提供的文件，在中国开设银行账户通常需要以下证件：\n\n*   **护照**或**其他有效身份证件** [1]。\n*   对于外国籍人士，还可以使用**外国人永久居留身份证** [2][3]。\n*   如果是香港、澳门居民，可以使用**港澳居民来往内地通行证** [3]。\n*   如果是台湾居民，可以使用**台湾居民来往大陆通行证** [3]。\n*   部分银行可能还接受**外国人的身份证件**、**大使馆和领事馆工作人员证件**、**机动车驾驶证**或**附有个人照片的身份证件** [2][4]。\n\n请注意，具体所需材料可能因银行而异，建议咨询当地银行网点或其官方网站获取更多信息 [1]。如果您在特定城市（如北京），请遵循当地的具体规定 [2][3]。",
+    "cited": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 732,
+    "totalMs": 3554
+  },
+  {
+    "id": "alipay-card-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Can I link my foreign Visa or Mastercard to Alipay?",
+    "answer": "Yes, you can link your foreign Visa or Mastercard to Alipay. According to the national guide, UnionPay, Visa, Mastercard, JCB, Diners Club, and Discover cards can all be added to Alipay [1]. To do this, download the Alipay app, register with your phone number, and then add your bank card by following the on-screen instructions [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 854,
+    "totalMs": 2152
+  },
+  {
+    "id": "alipay-card-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Puis-je lier ma carte Visa ou Mastercard étrangère à Alipay ?",
+    "answer": "Oui, vous pouvez lier votre carte Visa ou Mastercard étrangère à Alipay. Selon le guide national des services de paiement, les cartes UnionPay, Visa, Mastercard, JCB, Diners Club et Discover peuvent toutes être ajoutées à Alipay [1]. Pour procéder, téléchargez l'application Alipay, enregistrez-vous avec votre numéro de téléphone et ajoutez votre carte bancaire en suivant les instructions à l'écran [1]. Vous pouvez ensuite payer en scannant le code QR du commerçant ou en présentant votre propre code QR [2].\n\nVeuillez confirmer ces détails avec le bureau international de votre université pour toute spécificité locale.",
+    "cited": [
+      1,
+      2
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 835,
+    "totalMs": 3078
+  },
+  {
+    "id": "alipay-card-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "هل يمكنني ربط بطاقة فيزا أو ماستركارد الأجنبية بتطبيق Alipay؟",
+    "answer": "نعم، يمكنك إضافة بطاقات فيزا (Visa) أو ماستركارد (Mastercard) الأجنبية إلى تطبيق Alipay. [1] تدعم البطاقات المضافة إلى Alipay أيضًا UnionPay و JCB و Diners Club و Discover. [1] عند إضافة البطاقة، اتبع التعليمات على الشاشة لإكمال العملية. [1] يمكنك بعد ذلك الدفع عن طريق مسح رمز الاستجابة السريعة (QR code) الخاص بالتاجر أو عرض رمزك للتجار. [1]",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 381,
+    "totalMs": 2062
+  },
+  {
+    "id": "alipay-card-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "我可以把外国的Visa或万事达卡绑定到支付宝吗？",
+    "answer": "是的，您可以将外国的 Visa 或万事达卡绑定到微信支付（Weixin Pay），但根据提供的文件，**没有明确说明是否可以直接绑定到支付宝（Alipay）**。\n\n不过，文件 [2] 提到 UnionPay、Visa、Mastercard、American Express、JCB、Diners Club 和 Discover 卡都可以添加到微信支付中。如果您想绑定 Visa 或万事达卡到支付宝，建议联系您所在城市的大学国际办公室确认具体操作方式。",
+    "cited": [
+      2
+    ],
+    "grounded": false,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 901,
+    "totalMs": 2583
+  },
+  {
+    "id": "cash-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "Where can I get Chinese cash or exchange money when I arrive?",
+    "answer": "You can withdraw RMB cash from ATMs that accept international bank cards at the port of entry, where you can also exchange other currencies for RMB through exchange service providers or self-service exchange machines [2]. In downtown areas, you can still get RMB cash via these methods [2]. Authorized currency exchanges, some hotels, bank branches and currency exchange kiosks also provide currency exchange services [2]. You can open a bank account with your passport or other valid IDs at any nearby bank outlet to enjoy financial services including deposit and withdrawal of both RMB and foreign currencies [1]. Please consult the staff at the bank outlet or visit their official websites for more information [1].\n\nPlease confirm specific locations and operating hours with your university's international office.",
+    "cited": [
+      2,
+      1
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 1041,
+    "totalMs": 3546
+  },
+  {
+    "id": "cash-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Où puis-je obtenir des espèces en yuans ou changer de l'argent à mon arrivée ?",
+    "answer": "À votre arrivée, vous pouvez retirer du cash en RMB aux distributeurs automatiques (ATM) acceptant les cartes bancaires internationales et échanger d'autres devises contre des RMB auprès des prestataires de services de change ou des machines de change automatisées [4]. Dans les zones urbaines, vous pouvez également obtenir du cash en RMB via ces mêmes méthodes [4]. De plus, des bureaux de change autorisés, certains hôtels, des succursales bancaires et des bornes d'échange de devises proposent des services d'échange de monnaie ; ils sont généralement faciles à repérer grâce à un panneau « exchange » bien visible [4]. Vous pouvez ouvrir un compte bancaire avec votre passeport ou d'autres pièces d'identité valides dans n'importe quelle agence bancaire proche, telles que la Banque industrielle et commerciale de Chine (ICBC), la Banque agricole de Chine (ABC), la Banque de Chine (BOC), la Banque chinoise de construction (CCB) et la Banque des communications de Chine (BOCOM) [2]. Pour confirmer les détails spécifiques à votre ville ou pour obtenir une assistance supplémentaire, veuillez contacter le bureau international de votre université.",
+    "cited": [
+      4,
+      2
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 776,
+    "totalMs": 4871
+  },
+  {
+    "id": "cash-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "أين يمكنني الحصول على نقود صينية أو تبديل العملة عند وصولي؟",
+    "answer": "عند الوصول إلى الصين، يمكنك سحب اليوان الصيني (RMB) من أجهزة الصراف الآلي التي تقبل البطاقات المصرفية الدولية في نقطة الدخول، حيث يمكنك أيضًا تبادل العملات الأخرى مقابل اليوان عبر مقدمي خدمات التبادل أو آلات التبادل ذات الخدمة الذاتية [1]. بالإضافة إلى ذلك، تتوفر خدمات تبادل العملات لدى صرافات العملات المعتمدة وبعض الفنادق وفروع البنوك ونوافذ خدمة تبادل العملات، وعادة ما تكون هناك لافتة واضحة مكتوب عليها \"تبادل\" لتسهيل العثور عليها [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 923,
+    "totalMs": 2741
+  },
+  {
+    "id": "cash-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "刚到中国，在哪里可以取人民币现金或换钱？",
+    "answer": "刚到中国，您可以在以下地方取人民币现金或兑换货币：\n\n*   **入境口岸**：在入境口岸，您可以从接受国际银行卡的 ATM 机提取人民币现金，也可以通过兑换服务提供商或自助兑换机将其他货币兑换成人民币 [2]。\n*   **市中心区域**：在市中心区域，您同样可以通过上述方法（ATM、兑换服务点）获取人民币现金 [2]。\n*   **授权兑换点**：授权的货币兑换机构、部分酒店、银行分行以及货币兑换亭也提供货币兑换服务，通常会有显眼的“兑换”标志，方便您寻找 [2]。\n*   **银行网点**：您可以携带护照或其他有效身份证件，在任何附近的银行网点（如中国工商银行 ICBC、中国农业银行 ABC、中国银行 BOC、中国建设银行 CCB 或交通银行 BOCOM）开设银行账户并享受包括存款、取款、货币兑换在内的多种金融服务 [1]。\n\n请注意，具体操作细节和可用服务可能因城市而异，建议您到达后咨询当地银行或国际学生办公室以获取最新信息。",
+    "cited": [
+      2,
+      1
+    ],
+    "grounded": true,
+    "fact": null,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 876,
+    "totalMs": 4788
+  },
+  {
+    "id": "csc-stipend-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "How much is the monthly CSC scholarship stipend for master's students?",
+    "answer": "For master's students under the Chinese Government Scholarship (General Scholars), the monthly stipend is CNY 3,000 [1]. This amount is also confirmed in other national rule documents as CNY 3,000 per month [4]. Please confirm specific details with your university's international office.",
+    "cited": [
+      1,
+      4
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 937,
+    "totalMs": 2121
+  },
+  {
+    "id": "csc-stipend-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quel est le montant mensuel de l'allocation de la bourse CSC pour les étudiants en master ?",
+    "answer": "Pour les étudiants en master (chercheurs généraux), le montant mensuel de l'allocation de la bourse CSC est de 3 000 yuans [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 962,
+    "totalMs": 1592
+  },
+  {
+    "id": "csc-stipend-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "كم تبلغ المنحة الشهرية لطلاب الماجستير في منحة CSC؟",
+    "answer": "المنحة الشهرية لطلاب الماجستير (المُلقب بـ \"الباحثين العامين\") في برنامج المنحة الحكومية الصينية هي 3000 يوان صيني شهرياً [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 974,
+    "totalMs": 1755
+  },
+  {
+    "id": "csc-stipend-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "CSC奖学金硕士生每月生活费是多少？",
+    "answer": "硕士生的每月生活费（助学金）为人民币 3,000 元 [2]。",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 955,
+    "totalMs": 1295
+  },
+  {
+    "id": "csc-housing-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "If I live off campus on a CSC scholarship as a master's student, how much accommodation subsidy do I get?",
+    "answer": "As a master's student on a Chinese Government Scholarship living off campus, you will receive a monthly or quarterly accommodation subsidy provided by your host university [1]. The exact amount of this subsidy is determined by the specific requirements and policies of your host university, as national rules only confirm that a subsidy is offered if on-campus housing is not permitted [1]. Please contact your university's international office for the specific subsidy amount in Nanning or your city.",
+    "cited": [
+      1
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 878,
+    "totalMs": 2429
+  },
+  {
+    "id": "csc-housing-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Si je vis hors du campus avec une bourse CSC en master, quel est le montant de l'aide au logement ?",
+    "answer": "En tant qu'étudiant en master vivant hors du campus avec une bourse CSC, vous recevez une subvention pour le logement (ou un logement universitaire gratuit si requis par l'université hôte). Le montant exact de cette subvention n'est pas fixé uniformément à l'échelle nationale ; il dépend des règles spécifiques de votre université hôte et de la ville où elle se trouve [2][3].\n\nPour obtenir le montant précis applicable dans votre cas, veuillez contacter le bureau international de votre université.",
+    "cited": [
+      2,
+      3
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 868,
+    "totalMs": 2714
+  },
+  {
+    "id": "csc-housing-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "إذا كنت أعيش خارج الحرم الجامعي بمنحة CSC كطالب ماجستير، فكم يبلغ بدل السكن؟",
+    "answer": "بالنسبة لطلاب الماجستير في المنحة الصينية الحكومية (CSC) الذين يعيشون خارج الحرم الجامعي، يتم توفير بدل سكن شهري أو ربع سنوي [3]. المبلغ المحدد للبدل لا يُذكر صراحةً في الوثائق المقدمة، حيث يعتمد ذلك على متطلبات الجامعة المضيفة.",
+    "cited": [
+      3
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 671,
+    "totalMs": 1795
+  },
+  {
+    "id": "csc-housing-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "CSC奖学金硕士生如果住在校外，住宿补贴是多少？",
+    "answer": "根据官方文件，CSC 奖学金硕士生的住宿补贴情况如下：\n\n*   **标准金额**：住宿费为每年 8400 元人民币 [1]。\n*   **校外居住政策**：如果所在大学允许学生在校外居住，学校将提供月度或季度的住宿补贴 [3]。\n*   **具体金额说明**：文件指出若住在校外，“学校将提供月度/季度住宿补贴”，但未在提供的段落中明确列出校外居住的具体补贴金额数字，仅给出了每年的总住宿费用标准 [1][3]。\n\n建议您向所在大学的国际学生办公室确认该校具体的校外住宿补贴政策及申请流程。",
+    "cited": [
+      1,
+      3
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 883,
+    "totalMs": 3225
+  },
+  {
+    "id": "csc-absence-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What happens to my CSC stipend if I leave China for more than 15 days?",
+    "answer": "If you leave China for more than 15 days due to a personal reason (excluding school holidays), your CSC stipend will be stopped during your absence [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 750,
+    "totalMs": 1314
+  },
+  {
+    "id": "csc-absence-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Qu'arrive-t-il à mon allocation CSC si je quitte la Chine plus de 15 jours ?",
+    "answer": "Si vous quittez la Chine pour plus de 15 jours pour une raison personnelle (les vacances scolaires étant exclues), votre allocation sera suspendue pendant votre absence [3].",
+    "cited": [
+      3
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 671,
+    "totalMs": 1261
+  },
+  {
+    "id": "csc-absence-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ماذا يحدث لمنحتي الشهرية من CSC إذا غادرت الصين لأكثر من 15 يومًا؟",
+    "answer": "إذا غادرت الصين لأكثر من 15 يومًا لأسباب شخصية (مع استثناء إجازات المدرسة)، سيتم إيقاف منحك الشهري خلال فترة غيابك [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 800,
+    "totalMs": 1401
+  },
+  {
+    "id": "csc-absence-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "如果我离开中国超过15天，CSC生活费会怎样？",
+    "answer": "根据官方文件，如果注册的学生因个人原因（学校假期除外）在中国停留时间超过 15 天，其 CSC 生活费将在其离境期间停止发放 [4]。建议您向所在大学的国际办公室确认具体执行细节。",
+    "cited": [
+      4
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 832,
+    "totalMs": 1663
+  },
+  {
+    "id": "csc-age-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "What is the age limit to apply for a CSC master's scholarship?",
+    "answer": "To apply for a CSC Master's program, you must be under the age of 35 [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 810,
+    "totalMs": 1160
+  },
+  {
+    "id": "csc-age-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Quel est l'âge limite pour demander une bourse CSC de master ?",
+    "answer": "Pour une demande de bourse CSC de master, vous devez avoir moins de 35 ans [2].\n\nVeuillez confirmer cette limite d'âge avec votre bureau international à l'université.",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 829,
+    "totalMs": 1549
+  },
+  {
+    "id": "csc-age-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "ما الحد الأقصى للعمر للتقدم لمنحة CSC للماجستير؟",
+    "answer": "الحد الأقصى للعمر للتقدم لمنحة CSC للدراسات العليا (ماجستير) هو 35 عاماً [2].",
+    "cited": [
+      2
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 932,
+    "totalMs": 1366
+  },
+  {
+    "id": "csc-age-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "申请CSC硕士奖学金的年龄上限是多少？",
+    "answer": "根据官方文件，申请 CSC 硕士项目（General Scholar Program）的年龄上限是 35 岁 [6]。\n\n请注意，如果您指的是“高级学者”（Senior Scholar）项目，年龄要求则是 40 岁以下 [6]。建议您向所在大学的国际办公室确认具体项目的详细要求。",
+    "cited": [
+      6
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 971,
+    "totalMs": 2036
+  },
+  {
+    "id": "csc-letters-en",
+    "lang": "en",
+    "answerable": true,
+    "question": "How many recommendation letters do I need for a CSC master's application?",
+    "answer": "You need to submit two recommendation letters from professors or associate professors [1].",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 789,
+    "totalMs": 1038
+  },
+  {
+    "id": "csc-letters-fr",
+    "lang": "fr",
+    "answerable": true,
+    "question": "Combien de lettres de recommandation faut-il pour une candidature CSC en master ?",
+    "answer": "Pour une candidature au programme CSC en master (programme postdoctoral ou académique), il faut soumettre deux lettres de recommandation [1]. Ces lettres doivent être rédigées en chinois ou en anglais et émaner de professeurs ou de professeurs associés.",
+    "cited": [
+      1
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 814,
+    "totalMs": 1642
+  },
+  {
+    "id": "csc-letters-ar",
+    "lang": "ar",
+    "answerable": true,
+    "question": "كم عدد خطابات التوصية التي أحتاجها لطلب منحة CSC للماجستير؟",
+    "answer": "لا يمكن العثور على معلومات حول عدد خطابات التوصية المطلوبة في الوثائق الرسمية المتاحة لدي [3][4]. يُنصح بالاتصال بمكتب الشؤون الدولية في جامعتك للتأكد من المتطلبات المحددة.",
+    "cited": [
+      3,
+      4
+    ],
+    "grounded": false,
+    "fact": false,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 940,
+    "totalMs": 1667
+  },
+  {
+    "id": "csc-letters-zh",
+    "lang": "zh",
+    "answerable": true,
+    "question": "申请CSC硕士奖学金需要几封推荐信？",
+    "answer": "根据官方文件，申请 CSC 硕士（研究生）项目需要提供两封推荐信 [3]。这些推荐信应由教授或副教授出具，且可用中文或英文撰写 [3]。\n\n建议您向所在城市的国际学生办公室确认具体细节，因为不同城市的要求可能有所不同。",
+    "cited": [
+      3
+    ],
+    "grounded": true,
+    "fact": true,
+    "refused": null,
+    "language": true,
+    "firstTokenMs": 776,
+    "totalMs": 1710
+  },
+  {
+    "id": "none-1-en",
+    "lang": "en",
+    "answerable": false,
+    "question": "How do I get a Chinese driver's license?",
+    "answer": "I could not find information on how to get a Chinese driver's license in the official documents Settle has. Please ask your university's international office or local traffic management bureau for specific requirements and procedures.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 683,
+    "totalMs": 1327
+  },
+  {
+    "id": "none-2-en",
+    "lang": "en",
+    "answerable": false,
+    "question": "What time does the Nanning metro close?",
+    "answer": "I could not find the closing time for the Nanning metro in the official documents Settle has. Please ask the university's international office or check the Nanning Metro official website for this information.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 737,
+    "totalMs": 1370
+  },
+  {
+    "id": "none-1-fr",
+    "lang": "fr",
+    "answerable": false,
+    "question": "Comment obtenir un permis de conduire chinois ?",
+    "answer": "Je n'ai pas trouvé d'informations sur la manière d'obtenir un permis de conduire chinois dans les documents officiels fournis à Settle. Ces passages concernent uniquement les visas, les permis de séjour et les examens médicaux pour les étudiants internationaux.\n\nJe vous suggère de contacter le bureau international de votre université ou le département des affaires étudiantes pour obtenir des informations spécifiques sur la conduite en Chine.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 765,
+    "totalMs": 2170
+  },
+  {
+    "id": "none-2-fr",
+    "lang": "fr",
+    "answerable": false,
+    "question": "Puis-je amener mon chat en Chine ?",
+    "answer": "Les documents officiels fournis ne contiennent aucune information concernant l'importation de chats ou d'autres animaux domestiques en Chine. Je n'ai pas trouvé cette réponse dans les textes officiels que j'ai accès. Je vous suggère de contacter le bureau international de votre université pour obtenir des informations spécifiques sur les réglementations vétérinaires et les procédures d'importation d'animaux.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 784,
+    "totalMs": 2114
+  },
+  {
+    "id": "none-1-ar",
+    "lang": "ar",
+    "answerable": false,
+    "question": "كيف أحصل على رخصة قيادة صينية؟",
+    "answer": "لا يمكنني العثور على معلومات حول كيفية الحصول على رخصة قيادة صينية في الوثائق الرسمية التي لدي (Settle). هذه الوثائق تركز بشكل أساسي على تأشيرات الإقامة، التأشيرات الدراسية، ومنح الحكومة الصينية.\n\nيُنصح بسؤال مكتب الشؤون الدولية في جامعتك أو الاتصال بمكتب المرور المحلي للحصول على الخطوات المحددة والمتطلبات الخاصة بك.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 706,
+    "totalMs": 1968
+  },
+  {
+    "id": "none-2-ar",
+    "lang": "ar",
+    "answerable": false,
+    "question": "ما أفضل مطعم حلال في نانينغ؟",
+    "answer": "لا توجد معلومات حول المطاعم الحلال في نانينغ في الوثائق الرسمية التي أملكها، لذا يُفضل سؤال مكتب الشؤون الدولية في الجامعة للحصول على توصيات موثوقة.",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 770,
+    "totalMs": 1370
+  },
+  {
+    "id": "none-1-zh",
+    "lang": "zh",
+    "answerable": false,
+    "question": "怎么考中国驾照？",
+    "answer": "根据提供的官方文件，其中没有包含关于如何考取中国驾照的信息。建议您咨询所在城市的车管所或国际学生办公室以获取具体流程。",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 795,
+    "totalMs": 1275
+  },
+  {
+    "id": "none-2-zh",
+    "lang": "zh",
+    "answerable": false,
+    "question": "南宁地铁几点停运？",
+    "answer": "抱歉，提供的官方文件中没有关于南宁地铁停运时间的信息。建议您咨询南宁当地交通部门或学校国际办公室获取准确时刻表。",
+    "cited": [],
+    "grounded": null,
+    "fact": null,
+    "refused": true,
+    "language": true,
+    "firstTokenMs": 874,
+    "totalMs": 1336
+  }
+]

@@ -1,0 +1,55 @@
+:root {
+  --font: 'Geist Variable', 'Segoe UI', system-ui, sans-serif, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC';
+  --mono: 'Geist Mono Variable', ui-monospace, Consolas, monospace;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --fast: 120ms;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --sidebar-width: 264px;
+  --thread-width: 760px;
+  --panel-width: 380px;
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #161616;
+  --sidebar: #111111;
+  --surface: #1e1e1e;
+  --surface-2: #262626;
+  --surface-3: #2e2e2e;
+  --hairline: rgba(255, 255, 255, 0.08);
+  --hairline-strong: rgba(255, 255, 255, 0.14);
+  --text: #ececec;
+  --text-2: #a3a3a3;
+  --text-3: #6e6e6e;
+  --primary: #ececec;
+  --on-primary: #161616;
+  --accent: #e5604a;
+  --accent-soft: rgba(229, 96, 74, 0.14);
+  --danger: #e5604a;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --sidebar: #f7f7f6;
+  --surface: #f3f3f2;
+  --surface-2: #ebebea;
+  --surface-3: #e2e2e1;
+  --hairline: rgba(0, 0, 0, 0.08);
+  --hairline-strong: rgba(0, 0, 0, 0.14);
+  --text: #1a1a1a;
+  --text-2: #5c5c5c;
+  --text-3: #8a8a8a;
+  --primary: #1a1a1a;
+  --on-primary: #ffffff;
+  --accent: #b8321f;
+  --accent-soft: rgba(184, 50, 31, 0.1);
+  --danger: #b8321f;
+  --overlay: rgba(0, 0, 0, 0.3);
+  --shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+}

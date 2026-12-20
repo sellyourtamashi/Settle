@@ -1,0 +1,222 @@
+{
+  "retrieval": {
+    "results": {
+      "keyword": {
+        "all": {
+          "hit1": 0.24,
+          "hit3": 0.37,
+          "hit6": 0.4,
+          "mrr": 0.30433333333333334,
+          "n": 100
+        },
+        "en": {
+          "hit1": 0.72,
+          "hit3": 0.84,
+          "hit6": 0.88,
+          "mrr": 0.7879999999999999,
+          "n": 25
+        },
+        "fr": {
+          "hit1": 0.2,
+          "hit3": 0.36,
+          "hit6": 0.44,
+          "mrr": 0.2826666666666667,
+          "n": 25
+        },
+        "ar": {
+          "hit1": 0.04,
+          "hit3": 0.16,
+          "hit6": 0.16,
+          "mrr": 0.09333333333333332,
+          "n": 25
+        },
+        "zh": {
+          "hit1": 0,
+          "hit3": 0.12,
+          "hit6": 0.12,
+          "mrr": 0.05333333333333333,
+          "n": 25
+        }
+      },
+      "semantic": {
+        "all": {
+          "hit1": 0.51,
+          "hit3": 0.79,
+          "hit6": 0.86,
+          "mrr": 0.6564999999999999,
+          "n": 100
+        },
+        "en": {
+          "hit1": 0.8,
+          "hit3": 0.96,
+          "hit6": 0.96,
+          "mrr": 0.88,
+          "n": 25
+        },
+        "fr": {
+          "hit1": 0.44,
+          "hit3": 0.8,
+          "hit6": 0.96,
+          "mrr": 0.648,
+          "n": 25
+        },
+        "ar": {
+          "hit1": 0.44,
+          "hit3": 0.76,
+          "hit6": 0.8,
+          "mrr": 0.5946666666666667,
+          "n": 25
+        },
+        "zh": {
+          "hit1": 0.36,
+          "hit3": 0.64,
+          "hit6": 0.72,
+          "mrr": 0.5033333333333334,
+          "n": 25
+        }
+      },
+      "hybrid": {
+        "all": {
+          "hit1": 0.51,
+          "hit3": 0.71,
+          "hit6": 0.78,
+          "mrr": 0.6190000000000001,
+          "n": 100
+        },
+        "en": {
+          "hit1": 0.8,
+          "hit3": 0.92,
+          "hit6": 0.96,
+          "mrr": 0.87,
+          "n": 25
+        },
+        "fr": {
+          "hit1": 0.48,
+          "hit3": 0.76,
+          "hit6": 0.92,
+          "mrr": 0.6326666666666667,
+          "n": 25
+        },
+        "ar": {
+          "hit1": 0.4,
+          "hit3": 0.68,
+          "hit6": 0.72,
+          "mrr": 0.5433333333333333,
+          "n": 25
+        },
+        "zh": {
+          "hit1": 0.36,
+          "hit3": 0.48,
+          "hit6": 0.52,
+          "mrr": 0.43,
+          "n": 25
+        }
+      }
+    },
+    "misses": {
+      "keyword": [
+        "rp-extend-ar",
+        "rp-extend-zh",
+        "nanning-extend-ar",
+        "nanning-extend-zh",
+        "fee-1y-fr",
+        "fee-1y-ar",
+        "fee-1y-zh",
+        "fee-3y-fr",
+        "fee-3y-ar",
+        "fee-3y-zh",
+        "processing-en",
+        "processing-fr",
+        "processing-ar",
+        "processing-zh",
+        "nanning-address-ar",
+        "nanning-address-zh",
+        "work-fr",
+        "work-ar",
+        "work-zh",
+        "temp-registration-ar",
+        "temp-registration-zh",
+        "medical-nanning-ar",
+        "medical-nanning-zh",
+        "change-info-en",
+        "change-info-fr",
+        "change-info-ar",
+        "change-info-zh",
+        "lost-passport-fr",
+        "lost-passport-ar",
+        "lost-passport-zh",
+        "receipt-stay-fr",
+        "receipt-stay-ar",
+        "receipt-stay-zh",
+        "visa-free-fr",
+        "visa-free-ar",
+        "visa-free-zh",
+        "health-cert-fr",
+        "health-cert-ar",
+        "health-cert-zh",
+        "bank-account-ar",
+        "bank-account-zh",
+        "alipay-card-zh",
+        "cash-fr",
+        "cash-ar",
+        "cash-zh",
+        "csc-stipend-fr",
+        "csc-stipend-ar",
+        "csc-stipend-zh",
+        "csc-housing-en",
+        "csc-housing-fr",
+        "csc-housing-ar",
+        "csc-housing-zh",
+        "csc-absence-fr",
+        "csc-absence-ar",
+        "csc-absence-zh",
+        "csc-age-ar",
+        "csc-age-zh",
+        "csc-letters-fr",
+        "csc-letters-ar",
+        "csc-letters-zh"
+      ],
+      "semantic": [
+        "fee-1y-zh",
+        "fee-3y-ar",
+        "processing-en",
+        "processing-fr",
+        "processing-ar",
+        "processing-zh",
+        "nanning-address-zh",
+        "work-zh",
+        "change-info-ar",
+        "change-info-zh",
+        "lost-passport-zh",
+        "visa-free-ar",
+        "visa-free-zh",
+        "csc-letters-ar"
+      ],
+      "hybrid": [
+        "fee-1y-zh",
+        "fee-3y-ar",
+        "processing-en",
+        "processing-fr",
+        "processing-ar",
+        "processing-zh",
+        "nanning-address-zh",
+        "work-zh",
+        "change-info-ar",
+        "change-info-zh",
+        "lost-passport-zh",
+        "visa-free-ar",
+        "visa-free-zh",
+        "alipay-card-zh",
+        "csc-stipend-ar",
+        "csc-stipend-zh",
+        "csc-housing-zh",
+        "csc-age-ar",
+        "csc-age-zh",
+        "csc-letters-fr",
+        "csc-letters-ar",
+        "csc-letters-zh"
+      ]
+    },
+    "count": 100
+  }
+}

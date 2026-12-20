@@ -1,0 +1,120 @@
+[
+  {
+    "id": "nia-residence-permit",
+    "title": "Service Guide on Issuance of Residence Permit for Foreigners",
+    "publisher": "National Immigration Administration",
+    "scope": "All of China",
+    "url": "https://en.nia.gov.cn/n147423/n147478/n147715/c158270/content.html",
+    "topics": [
+      "residence permit"
+    ]
+  },
+  {
+    "id": "nia-visa-extension",
+    "title": "Guide on Visa Extension, Change and Reissuance for Foreigners",
+    "publisher": "National Immigration Administration",
+    "scope": "All of China",
+    "url": "https://en.nia.gov.cn/n147423/n147478/n147715/c158249/content.html",
+    "topics": [
+      "visa"
+    ]
+  },
+  {
+    "id": "gxmu-residence-permit",
+    "title": "Visa and Residence Permit",
+    "publisher": "Guangxi Medical University, Nanning",
+    "scope": "Nanning",
+    "url": "https://gjy.gxmu.edu.cn/en/StudyInGXMU/SA/RP/t5617.html",
+    "topics": [
+      "residence permit",
+      "nanning",
+      "registration"
+    ]
+  },
+  {
+    "id": "gxu-residence-permit",
+    "title": "Applying for a Residence Permit",
+    "publisher": "Guangxi University, Nanning",
+    "scope": "Nanning",
+    "url": "https://www.gxu.edu.cn/en/info/1221/1997.htm",
+    "topics": [
+      "residence permit",
+      "nanning"
+    ]
+  },
+  {
+    "id": "shanghai-study-residence",
+    "title": "Essential guide for international students on study residence permits and stay permits",
+    "publisher": "Shanghai Municipal Government",
+    "scope": "Shanghai",
+    "url": "https://english.shanghai.gov.cn/en-FAQs-StudyinShanghai/20250828/4aa4af7d361b4e39b0499362890c5b03.html",
+    "topics": [
+      "residence permit",
+      "visa"
+    ]
+  },
+  {
+    "id": "beijing-student-residence",
+    "title": "Instructions on Application for International Student Residence Permit",
+    "publisher": "Beijing Municipal Government",
+    "scope": "Beijing",
+    "url": "https://english.beijing.gov.cn/mostrequested/residencepermit/international/202005/t20200520_1904041.html",
+    "topics": [
+      "residence permit"
+    ]
+  },
+  {
+    "id": "beijing-residence-x1",
+    "title": "Residence permits for study: documents and timeline",
+    "publisher": "Beijing Municipal Government",
+    "scope": "Beijing",
+    "url": "https://wb.beijing.gov.cn/en/express/202312/t20231221_3507251.html",
+    "topics": [
+      "residence permit",
+      "visa"
+    ]
+  },
+  {
+    "id": "pboc-payment-guide",
+    "title": "Guide to Payment Services in China",
+    "publisher": "People's Bank of China",
+    "scope": "All of China",
+    "url": "https://nanjing.pbc.gov.cn/goutongjiaoliu/attachDir/2025/12/2025123019294925271.pdf",
+    "topics": [
+      "banking",
+      "payment"
+    ]
+  },
+  {
+    "id": "beijing-bank-card",
+    "title": "Bank Card Application Guide",
+    "publisher": "Beijing Municipal Government",
+    "scope": "Beijing",
+    "url": "https://english.beijing.gov.cn/specials/beijingservice/pkx/paymentfour/",
+    "topics": [
+      "banking"
+    ]
+  },
+  {
+    "id": "csc-coverage",
+    "title": "Chinese Government Scholarship: programs, coverage and standard",
+    "publisher": "Beijing Municipal Government, from the China Scholarship Council",
+    "scope": "All of China",
+    "url": "https://english.beijing.gov.cn/studyinginbeijing/scholarshipapplications/202005/t20200510_1893470.html",
+    "topics": [
+      "scholarship",
+      "csc"
+    ]
+  },
+  {
+    "id": "csc-application-guide",
+    "title": "Application Guide for Chinese Government Scholarship",
+    "publisher": "Huainan Municipal Government",
+    "scope": "All of China",
+    "url": "https://huainan.gov.cn/HUAINANCHINA/Education/1260095710.html",
+    "topics": [
+      "scholarship",
+      "csc"
+    ]
+  }
+]

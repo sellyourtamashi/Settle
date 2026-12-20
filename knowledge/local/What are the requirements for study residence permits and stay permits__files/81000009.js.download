@@ -1,0 +1,94 @@
+var LoadAllJs = new function () {};
+ LoadAllJs.AllFiles = [{code: "UTF-8", isdefer: 0, ID: 0, url: "https://wza.shanghai.gov.cn/a11y/a11y-int/schubert.js"}, {code: "UTF-8", isdefer: 0, ID: 1, url: "https://stat.shanghai.gov.cn/js/ew_tracker.js"}, {code: "UTF-8", isdefer: 0, ID: 2, url: "https://stat.shanghai.gov.cn/wzagjt/jhelper_wza.js"}, {code: "UTF-8", isdefer: 0, ID: 3, url: "https://jhelper.shanghai.gov.cn/wzagjt/a11y/access.js"}, {code: "UTF-8", isdefer: 0, ID: 4, url: "https://stat.shanghai.gov.cn/js/point_js/point_358.js"}];
+LoadAllJs.Domain_ID = [{domain: "https://english.shanghai.gov.cn", IDs: [0,1,2,3,4]}, {domain: "http://english.shanghai.gov.cn", IDs: [0,1,2,3,4]}];LoadAllJs.filesUTF8 = [];
+LoadAllJs.filesGBK = [];
+LoadAllJs.filesAdddefer = [];
+LoadAllJs.getAbsolutePath = function(relateivePath, _currPath) {
+	if (relateivePath.indexOf("http:") == 0 || relateivePath.indexOf("https:") == 0) return relateivePath;
+	else if (relateivePath.indexOf("/") == 0) {
+		var h = _currPath.substr(0, _currPath.indexOf("//") + 2);
+		var m = _currPath.substr(_currPath.indexOf("//") + 2);
+		m = m.substr(0, m.indexOf("/"));
+		return h + m + relateivePath
+	} else {
+		var h = _currPath.substr(0, _currPath.lastIndexOf("/"));
+		while (relateivePath.indexOf("../") == 0) {
+			relateivePath = relateivePath.substr(3);
+			h = h.substr(0, h.lastIndexOf("/"))
+		}
+		return h + "/" + relateivePath
+	}
+};
+LoadAllJs.needIDs = [];
+for (var dii = 0; dii < LoadAllJs.Domain_ID.length; dii++) {
+	if (location.href.toLowerCase().indexOf(LoadAllJs.Domain_ID[dii].domain.toLowerCase()) == 0) {
+		LoadAllJs.needIDs = LoadAllJs.Domain_ID[dii].IDs;
+		break
+	}
+}
+for (var nii = 0; nii < LoadAllJs.needIDs.length; nii++) {
+	for (var afi = 0; afi < LoadAllJs.AllFiles.length; afi++) {
+		var fileone = LoadAllJs.AllFiles[afi];
+		if (fileone.ID == LoadAllJs.needIDs[nii]) {
+			if (fileone.code.toLowerCase() == "utf-8") LoadAllJs.filesUTF8.push(fileone.url);
+			else LoadAllJs.filesGBK.push(fileone.url);
+			if (fileone.isdefer == "1") LoadAllJs.filesAdddefer.push(fileone.url);
+			break
+		}
+	}
+}
+LoadAllJs.scripts = document.getElementsByTagName("script");
+LoadAllJs.currPath = LoadAllJs.scripts[LoadAllJs.scripts.length - 1].getAttribute("src");
+LoadAllJs.currPath = LoadAllJs.getAbsolutePath(LoadAllJs.currPath, location.href);
+LoadAllJs.judgeSrcExist = function(_tagname, _src) {
+	var _end = _src.toLocaleLowerCase();
+	if (_end.indexOf("/") > -1) _end = _end.substr(_end.lastIndexOf("/") + 1);
+	var hasExist = false;
+	var tags = document.getElementsByTagName(_tagname);
+	var attrName = _tagname == "link" ? "href" : "src";
+	for (var ij = 0; ij < tags.length; ij++) {
+		if (!tags[ij].getAttribute(attrName)) continue;
+		var hisSrc = tags[ij].getAttribute(attrName).toLocaleLowerCase();
+		if (hisSrc.indexOf("/") > -1) hisSrc = hisSrc.substr(hisSrc.lastIndexOf("/") + 1);
+		if (_tagname == "script" && _end.indexOf("jquery") > -1) {
+			if (hisSrc.indexOf("jquery") > -1) {
+				hasExist = true;
+				break
+			}
+		} else {
+			if (_end == hisSrc) {
+				hasExist = true;
+				break
+			}
+		}
+	}
+	return hasExist
+};
+LoadAllJs.WriteDom = function(_filename, _charset) {
+	var isJsFile = _filename.toLocaleLowerCase().lastIndexOf(".css") != _filename.length - 4;
+	if (isJsFile) {
+		if (LoadAllJs.judgeSrcExist("script", _filename) == false) {
+			var deferStr = "";
+			if (LoadAllJs.InArr(_filename, LoadAllJs.filesAdddefer)) {
+				deferStr = " defer=\"defer\""
+			}
+			document.write("<script type=\"text/javascript\"" + deferStr + " charset=\"" + _charset + "\" src=\"" + LoadAllJs.getAbsolutePath(_filename, LoadAllJs.currPath) + "\"></script>")
+		}
+	} else {
+		if (LoadAllJs.judgeSrcExist("link", _filename) == false) {
+			document.write("<link href=\"" + LoadAllJs.getAbsolutePath(_filename, LoadAllJs.currPath) + "\" charset=\"" + _charset + "\" rel=\"stylesheet\" type=\"text/css\" />")
+		}
+	}
+};
+LoadAllJs.InArr = function(_filename, _arr) {
+	for (var i = 0; i < _arr.length; i++) {
+		if (_arr[i] == _filename) return true
+	}
+	return false
+};
+for (var i = 0; i < LoadAllJs.filesUTF8.length; i++) {
+	LoadAllJs.WriteDom(LoadAllJs.filesUTF8[i], "utf-8")
+}
+for (var i = 0; i < LoadAllJs.filesGBK.length; i++) {
+	LoadAllJs.WriteDom(LoadAllJs.filesGBK[i], "gbk")
+}
